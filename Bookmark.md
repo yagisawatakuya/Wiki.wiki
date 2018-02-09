@@ -8,7 +8,7 @@ https://irec.jp/wordpress/custom-post-type/custom-post-conditional-branching/
 Advanced Custom Fieldsの関数の全部の使い方を調べてみた<br>
 https://blog.s-giken.net/255.html
 
-# javascript JQuery
+# javascript & JQuery
 
 ##### アニメーション
 pixijs<br>
