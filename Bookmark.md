@@ -5,8 +5,11 @@
 https://irec.jp/wordpress/custom-post-type/custom-post-conditional-branching/
 
 ### プラグイン
+**Advanced Custom Fields**
 Advanced Custom Fieldsの関数の全部の使い方を調べてみた<br>
 https://blog.s-giken.net/255.html
+WordPressプラグイン「Advanced custom field」の基本的な使い方と用例<br>
+https://www.tam-tam.co.jp/tipsnote/cms/post2000.html
 
 # javascript & JQuery
 
