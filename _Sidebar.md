@@ -6,5 +6,6 @@
 * [[jQuery]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/jQuery/_edit)
 * [[PHP]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/PHP/_edit)
 * [[WordPress]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/WordPress/_edit)
+* [[gulp]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/gulp/_edit)
 * [[SVG]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/SVG/_edit)
 * [[tool]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/tool/_edit)
