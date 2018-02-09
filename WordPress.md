@@ -1,12 +1,19 @@
-カスタム投稿の記事がページ送りで反映されない場合の対応<br>
-原因：ホームでは通常のポスト数でページ数を判断しているため
+記事のタイトルを出力する
 ```
-add_action( 'pre_get_posts', 'home_posts_type' );
-function home_posts_type( $wp_query ) {
-  if ( ! is_admin() && $wp_query->is_main_query() && $wp_query->is_home() ) {
-    $wp_query->set( 'post_type', array( 'カスタム投稿' ) );
-  }
-}
+<?php the_title(); ?>           //htmlタグを含む
+<?php the_title_attribute(); ?> //htmlタグを含まない
+```
+
+管理バー非表示
+````
+add_filter( 'show_admin_bar', '__return_false' );
+```
+
+バージョンアップ表示を非表示に
+```
+add_filter('pre_site_transient_update_core', '__return_zero');
+remove_action('wp_version_check', 'wp_version_check');
+remove_action('admin_init', '_maybe_update_core');
 ```
 
 先頭表示を使用した場合の表示件数のズレ対応(無限スクロール)
