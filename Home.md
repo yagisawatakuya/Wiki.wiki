@@ -13,6 +13,9 @@
         <li>
           <a href="https://github.com/yagisawatakuya/Wiki/wiki/WordPress-Popular-Posts">WordPress Popular Posts</a>
         </li>
+        <li>
+          <a href="https://github.com/yagisawatakuya/Wiki/wiki/Yet-Another-Related-Posts-Plugin">Yet Another Related Posts Plugin</a>
+        </li>
       </ul>
     </ul>
   </li>
