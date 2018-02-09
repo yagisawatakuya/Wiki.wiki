@@ -23,5 +23,5 @@ function register_posttype_article() {
 }
 ```
 
-##YARPPの関連スコア設定が選択できない場合の対処方法
+##YARPPの関連スコア設定が選択できない場合の対処方法<br>
 https://love-guava.com/wordpress-yarpp/
