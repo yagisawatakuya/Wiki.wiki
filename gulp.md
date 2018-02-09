@@ -1,3 +1,20 @@
+## node.js
+nodist依存ファイルのアップデート
+```
+nodist update
+```
+
+node.jsの最新の安定板をインストール
+```
+nodist stable
+```
+
+バージョン確認
+```
+node -v
+```
+
+
 ## MEMO
 1. HTML一式をローカルにコピー
 2. コマンドラインで"npm install -g gulp-cli"を実行し、PC（グローバル）にgulpをインストール
