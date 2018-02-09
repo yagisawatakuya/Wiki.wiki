@@ -33,8 +33,8 @@ function home_posts_type( $wp_query ) {
     'posts_per_page' => $list_cnt,
     'paged' => $paged,
     'orderby' => 'post_date',
-    'post_type' => $page_state,
-    'post_status' => 'publish',
+    'post_type' => 'カスタム投稿',
+    'post_status' => 'publish'
   );
   $the_query = new WP_Query($args);
 
