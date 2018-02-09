@@ -10,7 +10,22 @@
   $mainvisual_size = 'full';
   $mainvisual_image = wp_get_attachment_image_src( $mainvisual_attachment_id, $mainvisual_size );
   $mainvisual = $mainvisual_image[0];
-  echo echo $mainvisual;
+  echo $mainvisual;
+?>
+```
+
+日付
+```
+<?php
+  $week = array( "日", "月", "火", "水", "木", "金", "土" );
+  $date = DateTime::createFromFormat('Ymd', get_field('event-date'));
+  $datetime = new DateTime($date->format('Y-m-d'));
+
+  echo $date->format('Y'); //年
+  echo $date->format('m'); //月
+  echo $date->format('d'); //日
+  echo $date->format('D'); //曜日
+  echo $week[$datetime->format("w")]; //曜日　日本語
 ?>
 ```
 
