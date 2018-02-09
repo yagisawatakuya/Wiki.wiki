@@ -1,15 +1,17 @@
+游ゴシック体
+```
+font-family: "游ゴシック体", "Yu Gothic", YuGothic, 'Hiragino Kaku Gothic Pro', 'ヒラギノ角ゴ Pro W3', Meiryo, メイリオ, sans-serif;
+```
+
+游明朝
+```
+font-family:"游明朝", YuMincho, "ヒラギノ明朝 ProN W3", "Hiragino Mincho ProN", "HG明朝E", "ＭＳ Ｐ明朝", "ＭＳ 明朝", serif;
+```
+
 iPhone や Android のブラウザーは、縦向き (Portrate mode) と横向き (Landscape mode) の文字サイズを自動調整する機能
 ```
 body {
   -webkit-text-size-adjust: 100%;
-}
-```
-
-複数行あった場合の最後の行に適用（Xはカラムの数、Yはカラムの数+1）
-https://github.com/kyaido/knowledge/issues/14
-```
-li:nth-child(Xn):nth-last-child(-n+Y) ~ li {
-    /* Add style rules */
 }
 ```
 
@@ -34,21 +36,19 @@ text-align: justify;
 text-justify: inter-ideograph;
 ```
 
-游ゴシック体
-```
-font-family: "游ゴシック体", "Yu Gothic", YuGothic, 'Hiragino Kaku Gothic Pro', 'ヒラギノ角ゴ Pro W3', Meiryo, メイリオ, sans-serif;
-```
-
-游明朝
-```
-font-family:"游明朝", YuMincho, "ヒラギノ明朝 ProN W3", "Hiragino Mincho ProN", "HG明朝E", "ＭＳ Ｐ明朝", "ＭＳ 明朝", serif;
-```
-
 cssで「...」つける
 ```
 display: -webkit-box;
 -webkit-box-orient: vertical;
 -webkit-line-clamp: 2;
+```
+
+複数行あった場合の最後の行に適用（Xはカラムの数、Yはカラムの数+1）
+https://github.com/kyaido/knowledge/issues/14
+```
+li:nth-child(Xn):nth-last-child(-n+Y) ~ li {
+    /* Add style rules */
+}
 ```
 
 IE用ハック
