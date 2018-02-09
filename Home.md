@@ -3,6 +3,18 @@
     <a href="https://github.com/yagisawatakuya/Wiki/wiki/Bookmark">Bookmark</a>
   </li>
   <li>
+    <a href="https://github.com/yagisawatakuya/Wiki/wiki/HTML">HTML</a>
+  </li>
+  <li>
+    <a href="https://github.com/yagisawatakuya/Wiki/wiki/CSS">CSS</a>
+  </li>
+  <li>
+    <a href="https://github.com/yagisawatakuya/Wiki/wiki/SCSS-SASS">SCSS SASS</a>
+  </li>
+  <li>
+    <a href="https://github.com/yagisawatakuya/Wiki/wiki/jQuery">jQuery</a>
+  </li>
+  <li>
     <a href="https://github.com/yagisawatakuya/Wiki/wiki/WordPress">WordPress</a>
     <ul>
       <li><a href="">Plugin</a></li>
@@ -18,5 +30,10 @@
         </li>
       </ul>
     </ul>
+  </li>
+  <li>
+    <a href="https://github.com/yagisawatakuya/Wiki/wiki/Bookmark">SVG</a>
+  </li><li>
+    <a href="https://github.com/yagisawatakuya/Wiki/wiki/Bookmark">tool</a>
   </li>
 </ul>
