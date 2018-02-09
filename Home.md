@@ -17,6 +17,7 @@
   <li>
     <a href="https://github.com/yagisawatakuya/Wiki/wiki/WordPress">WordPress</a>
     <ul>
+      <li><a href="https://github.com/yagisawatakuya/Wiki/wiki/Custom-Post">Custom Post</a></li>
       <li><a href="">Plugin</a></li>
       <ul>
         <li>
