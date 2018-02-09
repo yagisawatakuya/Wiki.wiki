@@ -4,5 +4,7 @@
 * [[CSS]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/CSS/_edit)
 * [[SCSS SASS]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/SCSS-SASS/_edit)
 * [[jQuery]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/jQuery/_edit)
-* [[tool]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/tool/_edit)
+* [[PHP]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/PHP/_edit)
 * [[WordPress]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/WordPress/_edit)
+* [[SVG]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/SVG/_edit)
+* [[tool]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/tool/_edit)
