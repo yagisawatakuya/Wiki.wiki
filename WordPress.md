@@ -16,6 +16,11 @@ remove_action('wp_version_check', 'wp_version_check');
 remove_action('admin_init', '_maybe_update_core');
 ```
 
+アップロードされた画像をリサイズ
+```
+add_image_size('img',750, 450, true);
+```
+
 先頭表示を使用した場合の表示件数のズレ対応(無限スクロール)
 ```
 <?php
