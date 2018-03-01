@@ -1,4 +1,4 @@
-## Compass MEMO
+## MEMO
 https://blog.codecamp.jp/compass-basic
 
 cd desktop<br>
