@@ -65,3 +65,42 @@ _:-ms-lang(x), _::-webkit-meter-bar,.shorei_mov ul {
      margin-top: 30px; /* Edge */
 }
 ```
+
+CSS3 Flexbox<br>
+https://liginc.co.jp/web/html-css/css/21024
+
+囲み枠サンプル<br>
+https://saruwakakun.com/html-css/reference/box
+
+リボンサンプル<br>
+https://saruwakakun.com/html-css/reference/ribbon
+
+蛍光ペンサンプル　http://plustrick.com/css_marker/
+```
+strong {
+  background: linear-gradient(transparent 40%, #FFB96D 40%); 
+  position: relative;
+}
+ 
+strong:before {
+    content: "";
+    width: 0;
+    height: 0;
+    border-bottom: 16px solid #FFB96D;
+    border-left: 6px solid transparent;
+    position: absolute;
+    bottom: 0;
+    left: -6px;
+}
+ 
+strong:after {
+    content: "";
+    width: 0;
+    height: 0;
+    border-top: 15px solid #FFB96D;
+    border-right: 6px solid transparent;
+    position: absolute;
+    bottom: 0;
+    right: -6px;
+}
+```
