@@ -12,5 +12,6 @@
   * [[WordPress Popular Posts]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/WordPress-Popular-Posts/_edit)
   * [[Yet Another Related Posts Plugin]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/Yet-Another-Related-Posts-Plugin/_edit)
 * [[gulp]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/gulp/_edit)
+* [[Compass]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/compass/_edit)
 * [[SVG]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/SVG/_edit)
 * [[tool]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/tool/_edit)
