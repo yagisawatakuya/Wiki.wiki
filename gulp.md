@@ -14,7 +14,8 @@ nodist stable
 node -v
 ```
 
-## gulp install 参考：https://ics.media/entry/3290
+## gulp install
+参考：https://ics.media/entry/3290
 
 1.ディレクトリ移動
 ```
@@ -32,7 +33,9 @@ npm install -D gulp
 ```
 
 
-## BrowserSync install　参考：https://qiita.com/niusounds/items/a95978f9a1cb328d3021
+## BrowserSync install
+参考：https://qiita.com/niusounds/items/a95978f9a1cb328d3021
+
 ```
 npm install -g browser-sync
 ```
