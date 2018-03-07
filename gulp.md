@@ -90,3 +90,6 @@ browser-sync start --server --files *
 5. "gulp"を実行しファイル監視を開始
 6. "src"フォルダの内容を編集
 7. "dist"フォルダに出力されたファイルをFTPでアップロード
+
+## おすすめプラグイン
+http://horicdesign.com/gulp/entry-194.html
