@@ -15,5 +15,6 @@
 * [[gulp]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/gulp/_edit)
 * [[Compass]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/compass/_edit)
 * [[SVG]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/SVG/_edit)
+* [[htaccess]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/htaccess/_edit)
 * [[ATOM]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/atom/_edit)
 * [[tool]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/tool/_edit)
