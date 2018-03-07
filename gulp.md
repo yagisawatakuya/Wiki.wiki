@@ -91,5 +91,5 @@ browser-sync start --server --files *
 6. "src"フォルダの内容を編集
 7. "dist"フォルダに出力されたファイルをFTPでアップロード
 
-## おすすめプラグイン
+## Plugin
 http://horicdesign.com/gulp/entry-194.html
