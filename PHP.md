@@ -1,4 +1,62 @@
+### グローバル関数
+
+```
+function branch($branch) {
+  
+   // branch('url');
+  if ($branch == "url") {  
+    echo 'url';
+  }
+
+   // branch('shop');
+  if ($branch == "shop") {  
+    echo 'shop';
+  }
+
+}
+```
+
 ### PHPのheader関数でリダイレクトする方法
+```
+header('Location: https://www.test.jp/');
+exit();
+```
 https://lab.syncer.jp/Web/PHP/Snippet/5/<br>
 http://www.flatflag.nir87.com/redirect-44<br>
 https://qiita.com/bossunn24/items/2d1a79d16d2bbf5947e9
+
+## $_SERVER サーバー情報および実行時の環境情報
+```
+$_SERVER["HTTPS"]
+$_SERVER["HTTP_HOST"]
+$_SERVER["REQUEST_URI"]
+$_SERVER["PHP_SELF"]
+$_SERVER["SERVER_NAME"]
+$_SERVER["DOCUMENT_ROOT"]
+$_SERVER["HTTP_USER_AGENT"]
+```
+http://php.net/manual/ja/reserved.variables.server.php
+
+
+## strstr — 文字列が最初に現れる位置を見つける
+```
+$email  = 'name@example.com';
+$domain = strstr($email, '@');
+echo $domain; // @example.com と表示します
+
+$user = strstr($email, '@', true); // PHP 5.3.0 以降
+echo $user; // name と表示します
+```
+http://php.net/manual/ja/function.strstr.php
+
+
+## mb_substr - 文字列の一部を得る
+```
+echo mb_substr('文字列', 0, 100, 'UTF-8'), '…';
+```
+
+## strip_tags - 文字列から HTML および PHP タグを取り除く
+```
+// <p> と <a> は許可します
+echo strip_tags($text, '<p><a>');
+```
