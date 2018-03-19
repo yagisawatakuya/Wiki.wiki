@@ -1,21 +1,3 @@
-### グローバル関数
-
-```
-function branch($branch) {
-  
-   // branch('url');
-  if ($branch == "url") {  
-    echo 'url';
-  }
-
-   // branch('shop');
-  if ($branch == "shop") {  
-    echo 'shop';
-  }
-
-}
-```
-
 ### PHPのheader関数でリダイレクトする方法
 ```
 header('Location: https://www.test.jp/');
@@ -59,4 +41,22 @@ echo mb_substr('文字列', 0, 100, 'UTF-8'), '…';
 ```
 // <p> と <a> は許可します
 echo strip_tags($text, '<p><a>');
+```
+
+### グローバル関数
+
+```
+function branch($branch) {
+  
+   // branch('url');
+  if ($branch == "url") {  
+    echo 'url';
+  }
+
+   // branch('shop');
+  if ($branch == "shop") {  
+    echo 'shop';
+  }
+
+}
 ```
