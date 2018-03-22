@@ -61,3 +61,13 @@ add_image_size('img',750, 450, true);
 
 ?>
 ```
+
+WP　自動更新の有効化・無効化
+```
+functions.php
+// 有効化
+add_filter('automatic_updater_disabled', '__return_true');
+// 無効化
+add_filter('automatic_updater_disabled', '__return_false');
+```
+https://www.nxworld.net/wordpress/wp-automatic-background-updates.html
