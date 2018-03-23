@@ -73,4 +73,5 @@ add_filter('automatic_updater_disabled', '__return_false');
 https://www.nxworld.net/wordpress/wp-automatic-background-updates.html<br>
 
 自動更新の有無確認<br>
-Background Update Tester
+Background Update Tester<br>
+https://ja.wordpress.org/plugins/background-update-tester/
