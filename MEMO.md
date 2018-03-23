@@ -1,0 +1,30 @@
+## Dreamweaver 
+
+タグ編集/タグ追加
+```
+Ctrl + T
+```
+
+## ATOM
+
+Docblockr<br>
+コメント自動保管
+```
+/**　改行でコメント作成
+```
+
+タグ編集/タグ追加
+```
+Shift + option + W
+```
+
+## その他メモ
+チャットワークのChromeアプリがありましたので共有します。<br />
+インストールすると、Chrome上で別アプリが動いているように使えます。<br />
+https://chrome.google.com/webstore/detail/%E3%83%81%E3%83%A3%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF/cdnfjpioepnoeojoighemmpnaogcfagj<br />
+<br />
+インストール後は以下のURLからアプリ一覧が表示できます。<br />
+chrome://apps/<br />
+「ChatWork」アイコンを右クリックすると以下の設定が可能です。<br />
+・「ウィンドウとして開く」をオンにすると、Chromeとは別窓で表示されるので分けて使えます。<br />
+・「ショートカットを作成」でデスクトップ上にショートカットを作成すると簡単に起動できます。<br />
