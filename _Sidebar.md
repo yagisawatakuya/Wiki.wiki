@@ -11,6 +11,7 @@
   * [[Advanced Custom Fields]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/Advanced-Custom-Fields/_edit)
   * [[WordPress Popular Posts]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/WordPress-Popular-Posts/_edit)
   * [[Yet Another Related Posts Plugin]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/Yet-Another-Related-Posts-Plugin/_edit)
+* [[Command prompt]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/command_prompt/_edit)
 * [[gulp]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/gulp/_edit)
 * [[Compass]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/compass/_edit)
 * [[SVG]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/SVG/_edit)
