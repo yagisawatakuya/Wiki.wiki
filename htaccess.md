@@ -15,6 +15,5 @@ require valid-user
 ```
 //ユーザー名 ：エンコードされたパスワード
 admin:yExaSiqDuWObk
-
 ```
 http://www.luft.co.jp/cgi/htpasswd.php
