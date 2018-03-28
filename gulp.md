@@ -37,6 +37,9 @@ npm install -D gulp
 参考：https://qiita.com/niusounds/items/a95978f9a1cb328d3021
 
 ```
+// プロジェクトにインストール
+npm install browser-sync --save-dev
+// グローバルインストール
 npm install -g browser-sync
 ```
 
