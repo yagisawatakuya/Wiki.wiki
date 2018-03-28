@@ -4,6 +4,11 @@
 ```
 Ctrl + T
 ```
+Emment機能
+```
+heder.header>nav>ul>li*5>a[href=#].test{サンプル$}
+```
+「tab」キーで展開
 
 ## ATOM
 
