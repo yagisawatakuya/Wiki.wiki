@@ -2,11 +2,11 @@
 
 ##ショートカットキー
 ```
-Shift+Enter	改行：<br>
-Ctrl+Shift+P	段落：<p></p>
-Ctrl+1～6	見出し 1～6 <h1>～<h6>
-Ctrl+B		強調 <strong></strong>
-Ctrl+T		テキストをタグで囲う
+Shift+Enter	  // 改行：<br>
+Ctrl+Shift+P	// 段落：<p></p>
+Ctrl+1～6	   // 見出し 1～6 <h1>～<h6>
+Ctrl+B		    // 強調 <strong></strong>
+Ctrl+T		    // テキストをタグで囲う
 ```
 ##タグ編集/タグ追加
 ```
