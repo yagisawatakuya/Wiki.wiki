@@ -30,7 +30,266 @@ npm init -y
 3.gulp install
 ```
 npm install -D gulp
+npm install プラグイン名 --save-dev
 ```
+
+※gulp uninstall 
+```
+npm uninstall プラグイン名 --save-dev
+```
+
+
+## gulp構築
+
+### Sassをコンパイル
+・gulp-sass インストール
+```
+npm install gulp-sass --save-dev
+```
+・gulpfile.jsに下記記述
+```
+// プラグインを読み込む
+var sass = require('gulp-sass');
+```
+```
+gulp.task('default', ['watch', 'scss']);
+```
+```
+// 自動コンパイル
+gulp.task('watch', () => {
+  gulp.watch(`./src/**/scss/**/*.scss`, ['scss']);
+});
+```
+「/**/」ミニマッチ
+scssディレクトリの間にディレクトリがいくつあっても、無くても対象とする
+```
+// scss - sassファイルコンパイル
+gulp.task("scss", () => {
+  //ファイルの参照先を指定
+  gulp.src('./src/**/scss/**/*.scss', {base: './src/'}) // base - 階層構造を維持したまま出力
+    // アプトプットスタイルにコンパイル
+    .pipe(sass({
+      outputStyle: 'expanded'
+    }))
+    //処理を行ったファイルの保存先を指定
+    .pipe(gulp.dest('./src/'));
+});
+```
+```
+// scss - sassファイルコンパイル
+gulp.task("scss", () => {
+  //ファイルの参照先を指定
+  gulp.src('./src/**/scss/**/*.scss', {base: './src/'}) // base - 階層構造を維持したまま出力
+    // アプトプットスタイルにコンパイル
+    .pipe(sass({
+      outputStyle: 'expanded'
+    }))
+    //処理を行ったファイルの保存先を指定
+    .pipe(gulp.dest('./src/'));
+});
+```
+
+### css ⇔ Scss　ディレクトリをリネーム
+・gulp-rename インストール
+```
+npm install gulp-rename --save-dev
+```
+・gulpfile.jsに下記記述
+```
+// プラグインを読み込む
+var rename = require( 'gulp-rename' );
+```
+・gulp.task("scss", () => {の中に記述
+```
+.pipe(rename((path) => {
+  path.dirname = path.dirname.replace('scss', 'css');
+}))
+```
+
+
+### エラー時にwatchを止めない
+・gulp-plumber インストール
+```
+npm install gulp-plumber --save-dev
+```
+・gulpfile.jsに下記記述
+```
+// プラグインを読み込む
+var rename = require( 'gulp-rename');
+```
+・gulp.task("scss", () => {の中に記述
+```
+.pipe(plumber())
+```
+
+
+### 更新のあったファイルのみを実行
+・gulp-cached インストール
+```
+npm install gulp-cached --save-dev
+```
+・gulpfile.jsに下記記述
+```
+// プラグインを読み込む
+var cache = require('gulp-cached');
+```
+・gulp.task("scss", () => {の中に記述
+```
+.pipe(cache('sass'))
+```
+
+
+### ベンダープリフィックス自動追加
+・gulp-postcss、autoprefixer インストール
+```
+npm install autoprefixer --save-dev
+npm install gulp-postcss --save-dev
+//npm i gulp-postcss -D
+```
+・gulpfile.jsに下記記述
+```
+// プラグインを読み込む
+var autoprefixer = require('autoprefixer');
+var postcss = require('gulp-postcss');
+```
+例
+```
+.pipe(postcss([
+  autoprefixer({
+    browsers: [
+      'ie >= 11',
+      'last 2 Edge versions',
+      'last 2 Chrome versions',
+      'last 2 Firefox versions',
+      'last 2 Safari versions',
+      'iOS >= 9.3',
+      'Android >= 4.2'
+    ]
+  })
+]))
+```
+
+### BrowserSyncインストール
+```
+npm install browser-sync --save-dev
+```
+・gulpfile.jsに下記記述
+```
+// server追加
+gulp.task('default', ['watch', 'scss', 'server']);
+```
+・ブラウザのリロードを自動化
+```
+gulp.task('watch', () => {
+  gulp.watch(`./src/**/scss/**/*.scss`, ['scss']);
+  gulp.watch(`./src/**/*`, ['server-reload']);
+});
+
+gulp.task('server-reload', () => {
+  browserSync.reload();
+});
+```
+・対象ディレクトリとインデックスファイルの指定
+```
+gulp.task('server', () => {
+  browserSync({
+    server: {
+      baseDir: './src/',
+      index: 'index.html'
+    }
+  });
+});
+```
+
+
+### 実行
+・最終gulpfile.js
+```
+// plugin - 読み込み
+var autoprefixer = require('autoprefixer');
+var browserSync = require('browser-sync');
+var gulp = require('gulp');
+var cache = require('gulp-cached');
+var plumber = require('gulp-plumber');
+var postcss = require('gulp-postcss');
+var rename = require( 'gulp-rename');
+var sass = require('gulp-sass');
+
+
+gulp.task('default', ['watch', 'scss', 'server']);
+
+// watch - 監視
+gulp.task('watch', () => {
+  gulp.watch(`./src/**/scss/**/*.scss`, ['scss']);
+  gulp.watch(`./src/**/*`, ['server-reload']);
+});
+
+// scss - sassファイルコンパイル
+gulp.task("scss", () => {
+
+  //ファイルの参照先を指定
+  gulp.src('./src/**/scss/**/*.scss', {base: './src/'})// base - 階層構造を維持したまま出力
+
+    // エラー時にwatchを止めない
+    .pipe(plumber())
+
+    // 更新のあったファイルのみを実行
+    .pipe(cache('sass'))
+
+    // アプトプットスタイルにコンパイル
+    .pipe(sass({
+      outputStyle: 'expanded'
+    }))
+
+    // ベンダープリフィックス自動追加
+    .pipe(postcss([
+      autoprefixer({
+        browsers: [
+          'ie >= 11',
+          'last 2 Edge versions',
+          'last 2 Chrome versions',
+          'last 2 Firefox versions',
+          'last 2 Safari versions',
+          'iOS >= 9.3',
+          'Android >= 4.2'
+        ]
+      })
+    ]))
+
+    // css ⇔ Scss　リネーム
+    .pipe(rename((path) => {
+      path.dirname = path.dirname.replace('scss', 'css');
+    }))
+
+    //処理を行ったファイルの保存先を指定
+    .pipe(gulp.dest('./src/'));
+
+});
+
+// browserSync - 対象ディレクトリとインデックスファイルの指定
+gulp.task('server', () => {
+  browserSync({
+    server: {
+      baseDir: './src/',
+      index: 'index.html'
+    }
+  });
+});
+
+// ブラウザのリロードを自動化
+gulp.task('server-reload', () => {
+  browserSync.reload();
+});
+
+```
+コマンドプロンプト
+```
+// 実行
+gulp
+```
+
+
+
 
 
 ## BrowserSync install
