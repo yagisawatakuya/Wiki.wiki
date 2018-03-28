@@ -204,6 +204,7 @@ gulp.task('server', () => {
 
 ### 実行
 ・最終gulpfile.js
+<details>
 ```
 // plugin - 読み込み
 var autoprefixer = require('autoprefixer');
@@ -282,6 +283,7 @@ gulp.task('server-reload', () => {
 });
 
 ```
+</details>
 コマンドプロンプト
 ```
 // 実行
@@ -293,6 +295,7 @@ gulp
 
 
 ## BrowserSync install
+<details>
 参考：https://qiita.com/niusounds/items/a95978f9a1cb328d3021
 
 ```
@@ -343,6 +346,7 @@ browser-sync start --server --files *.html
 browser-sync start --server --files "*.html, *.css, *.js"
 browser-sync start --server --files *
 ```
+</details>
 
 ## MEMO
 1. HTML一式をローカルにコピー
