@@ -202,9 +202,9 @@ gulp.task('server', () => {
 ```
 
 
-### 実行
-・最終gulpfile.js
+### 最終gulpfile.js
 <details>
+
 ```
 // plugin - 読み込み
 var autoprefixer = require('autoprefixer');
@@ -283,18 +283,24 @@ gulp.task('server-reload', () => {
 });
 
 ```
+
 </details>
-コマンドプロンプト
-```
-// 実行
-gulp
-```
 
+<hr>
 
+## MEMO
+1. HTML一式をローカルにコピー
+2. コマンドラインで"npm install -g gulp-cli"を実行し、PC（グローバル）にgulpをインストール
+3. cdコマンドでローカルのHTMLフォルダに移動
+4. "npm install"を実行し、プロジェクトの依存パッケージをダウンロード
+5. "gulp"を実行しファイル監視を開始
+6. "src"フォルダの内容を編集
+7. "dist"フォルダに出力されたファイルをFTPでアップロード
 
+### Plugin
+http://horicdesign.com/gulp/entry-194.html
 
-
-## BrowserSync install
+### BrowserSync install
 <details>
 参考：https://qiita.com/niusounds/items/a95978f9a1cb328d3021
 
@@ -347,15 +353,3 @@ browser-sync start --server --files "*.html, *.css, *.js"
 browser-sync start --server --files *
 ```
 </details>
-
-## MEMO
-1. HTML一式をローカルにコピー
-2. コマンドラインで"npm install -g gulp-cli"を実行し、PC（グローバル）にgulpをインストール
-3. cdコマンドでローカルのHTMLフォルダに移動
-4. "npm install"を実行し、プロジェクトの依存パッケージをダウンロード
-5. "gulp"を実行しファイル監視を開始
-6. "src"フォルダの内容を編集
-7. "dist"フォルダに出力されたファイルをFTPでアップロード
-
-## Plugin
-http://horicdesign.com/gulp/entry-194.html
