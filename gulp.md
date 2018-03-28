@@ -326,6 +326,7 @@ gulp.task('tinypng', function () {
     .pipe(gulp.dest('./src/_dist'));
 });
 ```
+参考：https://kuroeveryday.blogspot.jp/2015/10/gulp-tinypng-compress.html
 
 ### BrowserSync install
 <details>
