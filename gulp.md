@@ -144,7 +144,7 @@ var cache = require('gulp-cached');
 ```
 npm install autoprefixer --save-dev
 npm install gulp-postcss --save-dev
-//npm i gulp-postcss -D
+//npm i gulp-postcss -D ←短縮版
 ```
 ・gulpfile.jsに下記記述
 ```
@@ -297,8 +297,35 @@ gulp.task('server-reload', () => {
 6. "src"フォルダの内容を編集
 7. "dist"フォルダに出力されたファイルをFTPでアップロード
 
-### Plugin
-http://horicdesign.com/gulp/entry-194.html
+### 参考
+http://horicdesign.com/gulp/entry-194.html<br>
+https://hatsuka.info/coding/gulp<br>
+http://satohmsys.info/gulp-scss-compile/<br>
+https://blog.mismithportfolio.com/web/20160911postcss<br>
+http://cly7796.net/wp/other/to-copy-the-development-directory-in-gulp/<br>
+https://qiita.com/toshihirock/items/b6d8193f83d5d6ee2002<br>
+https://qiita.com/morishitter/items/46c751b9df09eeef2d7e<br>
+https://qiita.com/youthkee/items/f456fb5730655cc8f9c2
+
+### 画像の圧縮
+・gulp-tinypng-compres　インストール
+```
+npm install gulp-tinypng-compress --save-dev
+```
+・gulpfile.jsに下記記述
+```
+var tinyping = require('gulp-tinypng-compress');
+```
+```
+// 画像の圧縮
+gulp.task('tinypng', function () {
+  gulp.src([`${dir.src}/**/img/**/*.{png,jpg,jpeg}`])
+    .pipe(tinyping({
+      key: '★★★' // TinyPNGのAPI Key
+    }))
+    .pipe(gulp.dest('./src/_dist'));
+});
+```
 
 ### BrowserSync install
 <details>
