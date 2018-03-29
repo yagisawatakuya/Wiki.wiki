@@ -30,7 +30,7 @@ npm init -y
 3.gulp install
 ```
 npm install -D gulp
-npm install プラグイン名 --save-dev
+npm install gulp --save-dev
 ```
 
 ※gulp uninstall 
