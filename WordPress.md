@@ -72,6 +72,18 @@ add_filter('automatic_updater_disabled', '__return_false');
 ```
 https://www.nxworld.net/wordpress/wp-automatic-background-updates.html<br>
 
+アイキャッチ画像
+```
+//アイキャッチ画像を有効化
+add_theme_support('post-thumbnails');
+
+//サイズを指定して切り抜きをする(縦：100px 横100px)
+set_post_thumbnail_size(100, 100, true);
+
+//サイズを指定してリサイズさせる(縦：100px 横100px)
+set_post_thumbnail_size(100, 100);
+```
+
 自動更新の有無確認<br>
 Background Update Tester<br>
 https://ja.wordpress.org/plugins/background-update-tester/
