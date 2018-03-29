@@ -26,6 +26,9 @@ Docblockr<br>
 ```
 Shift + option + W
 ```
+gulp-control<br>
+パッケージ > gulp-control > open<br>
+
 project-manager<br>
 プロジェクトフォルダの登録<br>
 パッケージ > Project Manager > Save Project<br>
