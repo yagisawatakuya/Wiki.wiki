@@ -16,23 +16,23 @@ heder.header>nav>ul>li*5>a[href=#].test{サンプル$}
 
 ## ATOM
 
-Docblockr<br>
+##Docblockr<br>
 コメント自動保管
 ```
 /**　改行でコメント作成
 ```
 
-タグ編集/タグ追加
+##タグ編集/タグ追加
 ```
 Shift + option + W
 ```
-gulp-control<br>
+##gulp-control<br>
 パッケージ > gulp-control > open<br>
 ```
 ショートカット：ctrl + alt + o
 ```
 
-project-manager<br>
+##project-manager<br>
 プロジェクトフォルダの登録<br>
 パッケージ > Project Manager > Save Project<br>
 プロジェクトフォルダを呼び出す<br>
@@ -40,7 +40,7 @@ project-manager<br>
 ```
 ショートカット：Alt + Shift + p
 ```
-Open With Atomがうまくいかない場合<br>
+##Open With Atomがうまくいかない場合<br>
 システム設定で任意の項目をチェック
 
 ## LibreOffice
