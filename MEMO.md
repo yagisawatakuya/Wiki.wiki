@@ -28,6 +28,9 @@ Shift + option + W
 ```
 gulp-control<br>
 パッケージ > gulp-control > open<br>
+```
+ショートカット：ctrl + alt + o
+```
 
 project-manager<br>
 プロジェクトフォルダの登録<br>
