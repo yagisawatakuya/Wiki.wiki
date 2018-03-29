@@ -8,10 +8,10 @@
 
 ```
 <?php
-echo 'test';
-echo 'test'. $test . 'test01';
-echo 'test{$test}test01';
-print 'test';
+echo "test";
+echo "test'. $test .'test01";
+echo "test{$test}test01";
+print "test";
 ?>
 ```
 
