@@ -26,6 +26,12 @@ Docblockr<br>
 ```
 Shift + option + W
 ```
+project-manager<br>
+プロジェクトフォルダの登録<br>
+パッケージ > Project Manager > Save Project<br>
+プロジェクトフォルダを呼び出す<br>
+パッケージ > Project Manager > List Project<br>
+ショートカット：Alt + Shift + p
 
 ## LibreOffice
 印刷が1ページに収まらない場合<br>
