@@ -1,4 +1,23 @@
+## Cookie と セッションの違い
+#### Cookie（$_COOKIE）
+・Cookieが削除されるまで保存する<br>
+#### セッション （$_SESSION）
+・プラウザを閉じるまで保存する
+
+## 文字列書き方パターン
+
+```
+<?php
+echo 'test';
+echo 'test'. $test . 'test01';
+echo 'test{$test}test01';
+print 'test';
+?>
+```
+
+
 ### PHPのheader関数でリダイレクトする方法
+
 ```
 header('Location: https://www.test.jp/');
 exit();
