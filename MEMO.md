@@ -40,6 +40,8 @@ project-manager<br>
 ```
 ショートカット：Alt + Shift + p
 ```
+Open With Atomがうまくいかない場合<br>
+システム設定で任意の項目をチェック
 
 ## LibreOffice
 印刷が1ページに収まらない場合<br>
