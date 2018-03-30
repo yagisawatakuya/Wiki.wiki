@@ -52,3 +52,28 @@ ctrl + Shift + I
 ```
 ctrl + .
 ```
+
+##【カスタマイズ】背景画像を追加する
+環境設定 > 設定フォルダを開く > styles.less　を編集する
+```
+// Startup screen
+ul.background-message.centered {
+  background-image: url(/Users/★★★/Pictures/logo.png), url(/Users/★★★/Pictures/octocat.png);
+  background-repeat: no-repeat;
+  background-size: auto 80px, auto 1000px;
+  background-position: center, center 300%;
+}
+ul.background-message.centered li {
+  display: none;
+}
+
+// Editor screen
+atom-text-editor {
+  background-image: url(/Users/★★★/Pictures/rocket.svg);
+  background-repeat: no-repeat;
+  background-size: 340px auto;
+  background-position: 960px 760px;
+  background-color: initial;
+}
+```
+classなどは、デバッグモードで確認
