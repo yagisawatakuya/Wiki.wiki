@@ -18,4 +18,5 @@
 * [[SVG]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/SVG/_edit)
 * [[htaccess]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/htaccess/_edit)
 * [[tool]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/tool/_edit)
+* [[Editor]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/editor/_edit)
 * [[MEMO]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/memo/_edit)
