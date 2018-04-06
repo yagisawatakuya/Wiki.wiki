@@ -4,6 +4,16 @@
 <?php the_title_attribute(); ?> //htmlタグを含まない
 ```
 
+ユーザーエージェント切り替え<br>
+参考：http://millkeyweb.com/if-mobile/
+```
+<?php if ( wp_is_mobile() ) : ?>
+  // モバイル用コンテンツ
+<?php else: ?>
+  // PC用コンテンツ
+<?php endif; ?>
+```
+
 管理バー非表示
 ```
 add_filter( 'show_admin_bar', '__return_false' );
