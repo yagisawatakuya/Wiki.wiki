@@ -60,3 +60,18 @@ HTML要素の属性を取得したり設定する
 ```
 attr()
 ```
+
+
+location
+
+  $(window).on('load resize scroll',function(){
+    
+    var $search_wrap_position = $search_wrap.offset().top + $search_wrap.outerHeight();
+    
+    //div.body-wrap(ボタン直近の親要素)の最下部まで来たら要素を消す。
+    if($search_wrap_position <= $(window).scrollTop()+$(window).innerHeight()) {
+      $searchSubmit.hide();
+    }else{
+      $searchSubmit.show();;
+    }
+  });
