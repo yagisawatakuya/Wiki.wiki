@@ -5,23 +5,23 @@ https://qiita.com/yugokitajima/items/fd6919250b8cee766cdd
 
 非表示状態にあるものを表示
 ```
-show
+show()
 ```
 表示状態にあるものを非表示
 ```
-hide
+hide()
 ```
 CSSクラスを追加
 ```
-addClass
+addClass()
 ```
 CSSクラスを削除
 ```
-removeClass
+removeClass()
 ```
 CSSクラスが要素に無ければ追加し、あれば削除
 ```
-toggleClass
+toggleClass()
 ```
 各要素の高さを操作して、slideDown/slideUpの動作を交互に行う
 ```
@@ -29,7 +29,7 @@ slideToggle([speed], [callback])
 ```
 要素をフェードインで表示
 ```
-fadeIn() 
+fadeIn()
 ```
 要素をフェードアウトで非表示
 ```
