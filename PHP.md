@@ -15,6 +15,18 @@ print "test";
 ?>
 ```
 
+### ユーザーエージェント切り替え<br>
+参考：https://whitebear-seo.com/wordpress-conditional-mobile-pc/
+```
+function is_iphone() {
+    $is_iphone = (bool) strpos($_SERVER['HTTP_USER_AGENT'],'iPhone');
+    if ($is_iphone) {
+        return true;
+    } else {
+        return false;
+    }
+}
+```
 
 ### PHPのheader関数でリダイレクトする方法
 
