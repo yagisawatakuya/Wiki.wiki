@@ -3,6 +3,20 @@
 <?php the_title(); ?>           //htmlタグを含む
 <?php the_title_attribute(); ?> //htmlタグを含まない
 ```
+スラッグ取得
+```
+$post->post_name
+```
+phpファイルのロードする
+```
+// テーマフォルダ内の「content-product.php」をロードする
+// 引数は渡せない
+get_template_part( 'content', 'product' );
+// 引数を渡す
+include locate_template( 'xxxx.php' );
+include get_template_directory() . '/xxxx.php';
+include $_SERVER['DOCUMENT_ROOT'] . '/wp-content/themes/xxxx/exxxx.php';
+```
 
 ユーザーエージェント切り替え<br>
 参考：http://millkeyweb.com/if-mobile/
