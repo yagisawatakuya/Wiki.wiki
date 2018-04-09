@@ -1,3 +1,7 @@
+デバッグ
+```
+define('WP_DEBUG', false);
+```
 記事のタイトルを出力する
 ```
 <?php the_title(); ?>           //htmlタグを含む
