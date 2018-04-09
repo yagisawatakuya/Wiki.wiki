@@ -12,7 +12,7 @@ phpファイルのロードする
 // テーマフォルダ内の「content-product.php」をロードする
 // 引数は渡せない
 get_template_part( 'content', 'product' );
-// 引数を渡す
+// 引数を渡す方法
 include locate_template( 'xxxx.php' );
 include get_template_directory() . '/xxxx.php';
 include $_SERVER['DOCUMENT_ROOT'] . '/wp-content/themes/xxxx/exxxx.php';
