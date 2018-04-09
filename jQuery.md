@@ -60,7 +60,14 @@ HTML要素の属性を取得したり設定する
 ```
 attr()
 ```
-
+UA判別
+```
+var ua = navigator.userAgent;
+if (ua.indexOf('iPhone') > 0 || ua.indexOf('Android') > 0 && ua.indexOf('Mobile') > 0) {
+// SP
+}
+```
+参考：https://qiita.com/elmar_leitz/items/25c9ff9b433270449a84
 
 location
 
