@@ -69,13 +69,22 @@ _:-ms-lang(x), _::-webkit-meter-bar,.shorei_mov ul {
 CSS3 Flexbox<br>
 https://liginc.co.jp/web/html-css/css/21024
 
+CSSで三角形<br>
+https://saruwakakun.com/html-css/reference/speech-bubble<br>
+http://uchimiku-web.blog.jp/archives/64403317.html
+
 囲み枠サンプル<br>
 https://saruwakakun.com/html-css/reference/box
 
 リボンサンプル<br>
 https://saruwakakun.com/html-css/reference/ribbon
 
-蛍光ペンサンプル　http://plustrick.com/css_marker/
+蛍光ペンサンプル<br>
+http://plustrick.com/css_marker/
+
+CSSで最後の行にだけスタイルを適用する公式 <br>
+https://github.com/kyaido/knowledge/issues/14
+
 ```
 strong {
   background: linear-gradient(transparent 40%, #FFB96D 40%); 
