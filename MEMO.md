@@ -1,3 +1,11 @@
+## Chromeでスクリーンショットを撮る
+```
+F12 // developツールを開く
+Ctrl+Shift+P 
+cap・・・と入力
+Mobile Capture Full Size Screen を選択
+```
+
 
 ## LibreOffice
 印刷が1ページに収まらない場合<br>
