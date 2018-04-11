@@ -15,6 +15,12 @@ print "test";
 ?>
 ```
 
+### 関数が定義済みかどうかを確認
+```
+// function_exists( 関数 )
+var_dump( function_exists('test') );
+```
+
 ### ユーザーエージェント切り替え<br>
 参考：https://whitebear-seo.com/wordpress-conditional-mobile-pc/
 ```
