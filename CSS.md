@@ -81,10 +81,6 @@ https://saruwakakun.com/html-css/reference/ribbon
 
 蛍光ペンサンプル<br>
 http://plustrick.com/css_marker/
-
-CSSで最後の行にだけスタイルを適用する公式 <br>
-https://github.com/kyaido/knowledge/issues/14
-
 ```
 strong {
   background: linear-gradient(transparent 40%, #FFB96D 40%); 
@@ -113,3 +109,11 @@ strong:after {
     right: -6px;
 }
 ```
+
+CSSで最後の行にだけスタイルを適用する公式 <br>
+https://github.com/kyaido/knowledge/issues/14
+
+グラデーションで隠したテキストを「もっと見る」でスライド表示 <br>
+http://metrograph.jp/gradation_paragraph/<br>
+http://metrograph.jp/css_gradation_paragraph/<br>
+http://gimmicklog.main.jp/jquery/823/<br>
