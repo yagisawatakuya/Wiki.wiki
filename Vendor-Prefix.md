@@ -1,11 +1,11 @@
-* **-webkit-**<br>
+**-webkit-**<br>
 Chrome、 Safari、新しいバージョンの Opera、ほぼすべての iOS ブラウザ―（Firefox for iOS を含む）。基本的に WebKit ベースのブラウザーすべて
-* **-moz-**<br>
+**-moz-**<br>
 Firefox
-* **-o-**<br>
+**-o-**<br>
 WebKit 導入前の古い Opera
 ※不要
-* **-ms-**<br>
+**-ms-**<br>
 Internet Explorer と Microsoft Edge
 
 ### CSSプロパティ
