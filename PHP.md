@@ -56,6 +56,11 @@ $_SERVER["HTTP_USER_AGENT"]
 ```
 http://php.net/manual/ja/reserved.variables.server.php
 
+## str_replace — 検索置換
+```
+str_replace('検索文字列', '置換文字列', '検索対象の文字');
+```
+https://www.sejuku.net/blog/23430
 
 ## strstr — 文字列が最初に現れる位置を見つける
 ```
