@@ -15,13 +15,11 @@ $post->post_name
 
 ショートコード
 ```
-<?php
 function getTest() {
   $post_num = get_field('test');
   return $post_num_now;
 }
 add_shortcode('viewTest', 'getTest');
-?>
 ```
 
 phpファイルのロードする
