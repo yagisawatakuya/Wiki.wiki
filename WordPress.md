@@ -11,6 +11,19 @@ define('WP_DEBUG', false);
 ```
 $post->post_name
 ```
+
+
+ショートコード
+```
+<?php
+function getTest() {
+  $post_num = get_field('test');
+  return $post_num_now;
+}
+add_shortcode('viewTest', 'getTest');
+?>
+```
+
 phpファイルのロードする
 ```
 // テーマフォルダ内の「content-product.php」をロードする
