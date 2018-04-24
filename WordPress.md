@@ -22,6 +22,25 @@ function getTest() {
 add_shortcode('viewTest', 'getTest');
 ```
 
+
+カテゴリー子カテゴリー取得サンプル
+```
+foreach(get_the_terms(get_the_ID(),'○○○') as $cat){
+  if(count(get_the_terms(get_the_ID(),'○○○')) != 1){
+    echo $cat->name;
+  }
+}
+```
+
+「前の記事」「次の記事」特定カテゴリー除外
+```
+// カテゴリーのID指定
+$exclusion = '32, 33, 35, 36, 37, 38, 41, 43, 44, 45, 46, 47, 48, 143, 154, 155, 158';
+previous_post_link( '%link', _x('<span></span> 前へ', 'Previous post link'), false, $exclusion);
+next_post_link( '%link', _x('<span></span>次へ', 'Next post link'), false, $exclusion);
+```
+
+
 phpファイルのロードする
 ```
 // テーマフォルダ内の「content-product.php」をロードする
