@@ -79,6 +79,17 @@ remove_action('admin_init', '_maybe_update_core');
 add_image_size('img',750, 450, true);
 ```
 
+WordPressのURLの末尾にスラッシュを付ける
+```
+function add_slash_uri_end($uri, $type) {
+if ($type != 'single') {
+$uri = trailingslashit($uri);
+}
+return $uri;
+}
+add_filter('user_trailingslashit', 'add_slash_uri_end', 10, 2);
+```
+
 先頭表示を使用した場合の表示件数のズレ対応(無限スクロール)
 ```
 <?php
