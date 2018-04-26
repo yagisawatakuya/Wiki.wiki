@@ -60,6 +60,22 @@ HTML要素の属性を取得したり設定する
 ```
 attr()
 ```
+
+DOM操作 要素の追加メソッド<br>
+参考：https://qiita.com/nekoneko-wanwan/items/227ccad5f8cc449e91e9<br>
+<br>
+
+特定の要素が存在するかどうかを判別
+```
+$(function(){
+    if($('#sample').length){
+        ～　ここに「＃sample」が存在した場合の処理を記述　～
+    }
+});
+```
+参考：http://black-flag.net/jquery/20150324-5622.html
+
+
 UA判別
 ```
 var ua = navigator.userAgent;
