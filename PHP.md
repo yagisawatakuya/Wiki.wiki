@@ -56,6 +56,28 @@ $_SERVER["HTTP_USER_AGENT"]
 ```
 http://php.net/manual/ja/reserved.variables.server.php
 
+## isset — 変数がセットされていること、そして NULL でないことを検査する
+```
+$value = "テスト";
+if (isset($value)) {
+    echo "中身は入っています";
+}
+```
+## empty — 変数が空であるかどうかを検査する
+```
+$value = "テスト";
+if (!empty($value)) {
+    echo "中身は入っています";
+} 
+```
+## is_null — 指定した変数が NULL かどうかを調べます
+```
+$foo = NULL;
+var_dump(is_null($inexistent), is_null($foo));
+```
+
+
+
 ## str_replace — 検索置換
 ```
 str_replace('検索文字列', '置換文字列', '検索対象の文字');
