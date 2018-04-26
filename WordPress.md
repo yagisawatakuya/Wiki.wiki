@@ -22,6 +22,10 @@ function getTest() {
 add_shortcode('viewTest', 'getTest');
 ```
 
+カスタム投稿のアーカイブかどうか確認
+```
+is_post_type_archive()
+```
 
 カテゴリー子カテゴリー取得サンプル
 ```
