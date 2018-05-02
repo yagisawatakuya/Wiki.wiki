@@ -92,6 +92,8 @@ if($cfcb) {
   }
 }
 ```
+参考：http://wp-dsrt.hateblo.jp/entry/2015/03/29/163355<br>
+<br>
 
 ACFのwysiwygエディタの機能を制限
 ```
