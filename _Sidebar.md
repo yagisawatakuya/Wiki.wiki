@@ -18,6 +18,7 @@
 * [[gulp]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/gulp/_edit)
 * [[Compass]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/compass/_edit)
 * [[SVG]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/SVG/_edit)
+* [[Firebase]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/firebase/_edit)
 * [[htaccess]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/htaccess/_edit)
 * [[tool]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/tool/_edit)
 * [[Editor]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/editor/_edit)
