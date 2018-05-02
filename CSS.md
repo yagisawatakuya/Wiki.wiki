@@ -135,6 +135,24 @@ strong:after {
 }
 ```
 
+Webフォントの利用を指定する@font-face
+```
+@font-face {
+  font-family: "DINCondensed-Bold";
+  font-weight: 700;
+  font-style: normal;
+  src:
+    url(fonts/DINCondBold/DINCondBold.eot?#iefix) format("embedded-opentype"),
+    url(fonts/DINCondBold/DINCondBold.woff) format("woff"),
+    url(fonts/DINCondBold/DINCondBold.ttf) format("truetype"),
+    url(fonts/DINCondBold/DINCondBold.svg#DINCondBold) format("svg");
+}
+
+body {
+  font-family: "DINCondensed-Bold";
+}
+```
+
 CSSで最後の行にだけスタイルを適用する公式 <br>
 https://github.com/kyaido/knowledge/issues/14
 
