@@ -79,7 +79,20 @@ flex-wrap: wrap;
 -ms-flex-direction: row-reverse;
 flex-direction: row-reverse;
 ```
-
+IE9でFlexboxが使えるjs
+```
+<script src="https://code.jquery.com/jquery-3.2.1.min.js"></script>
+<!--[if lte IE 9]>
+<script src="flexibility.js"></script>
+<script>
+    $(function(){
+        flexibility(document.documentElement);
+    });
+</script>
+<![endif]-->
+```
+https://github.com/jonathantneal/flexibility<br>
+<br>
 
 CSSで三角形<br>
 https://saruwakakun.com/html-css/reference/speech-bubble<br>
