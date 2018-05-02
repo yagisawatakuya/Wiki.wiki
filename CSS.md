@@ -67,7 +67,19 @@ _:-ms-lang(x), _::-webkit-meter-bar,.shorei_mov ul {
 ```
 
 CSS3 Flexbox<br>
-https://liginc.co.jp/web/html-css/css/21024
+https://liginc.co.jp/web/html-css/css/21024<br>
+折り返しを許可
+```
+-webkit-flex-wrap: wrap;
+flex-wrap: wrap;
+```
+・並ぶ順序逆
+```
+-webkit-box-direction: reverse;
+-ms-flex-direction: row-reverse;
+flex-direction: row-reverse;
+```
+
 
 CSSで三角形<br>
 https://saruwakakun.com/html-css/reference/speech-bubble<br>
