@@ -68,7 +68,7 @@ _:-ms-lang(x), _::-webkit-meter-bar,.shorei_mov ul {
 
 CSS3 Flexbox<br>
 https://liginc.co.jp/web/html-css/css/21024<br>
-折り返しを許可
+・折り返しを許可
 ```
 -webkit-flex-wrap: wrap;
 flex-wrap: wrap;
