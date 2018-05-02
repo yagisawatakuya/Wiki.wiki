@@ -55,6 +55,28 @@ has_sub_field
 ?>
 ```
 
+meta_query
+```
+$args = array(
+     'meta_query' => array(
+          'relation' => 'OR',
+          array(
+               'key'     => 'color',
+               'value'   => 'red',
+               'compare' => 'NOT LIKE',
+          ),
+          array(
+               'key'     => 'price',
+               'value'   => array( 500, 2000 ),
+               'type'    => 'numeric',
+               'compare' => 'BETWEEN',
+          ),
+     ),
+);
+```
+参考：http://www.kerenor.jp/loop-sorted-by-customfield/<br>
+<br>
+
 指定したget_sub_fieldを一つのみ取出す
 ```
 <?php
