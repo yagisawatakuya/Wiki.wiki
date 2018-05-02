@@ -83,14 +83,14 @@ get_row_layoutの最初にあるテキストを出力
 
 チェックボックスの値を表示
 ```
- $cfcb = get_field_object('field_name');
- $cfcbId = get_post_meta($post->ID,'field_name');
- $cfcbId = $cfcbId[0];
- if($cfcb) {
- foreach($cfcbId as $v) {
- echo '<span class="ico-'. $v. '">' . $cfcb['choices'][$v] .'</span>';
- }
- }
+$cfcb = get_field_object('field_name');
+$cfcbId = get_post_meta($post->ID,'field_name');
+$cfcbId = $cfcbId[0];
+if($cfcb) {
+  foreach($cfcbId as $v) {
+    echo '<span class="ico-'. $v. '">' . $cfcb['choices'][$v] .'</span>';
+  }
+}
 ```
 
 ACFのwysiwygエディタの機能を制限
