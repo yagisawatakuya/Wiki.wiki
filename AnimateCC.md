@@ -30,6 +30,17 @@
 ```
 
 ### javascript
+メモ
+```
+// タイムライン再生
+exportRoot.play();
+// タイムライン停止
+exportRoot.stop();
+// フレームアクション再生
+gotoAndplay();
+// フレームアクション停止
+gotoAndStop();
+```
 再生・停止制御
 ```
 var startButton = document.getElementById('start_button');
@@ -66,15 +77,3 @@ document.onkeydown = function(e) {
     alert(keyCode);
 };
 ```
-
-```
-// タイムライン再生
-exportRoot.play();
-// タイムライン停止
-exportRoot.stop();
-// フレームアクション再生
-gotoAndplay();
-// フレームアクション停止
-gotoAndStop();
-```
-
