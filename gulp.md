@@ -381,3 +381,15 @@ browser-sync start --server --files "*.html, *.css, *.js"
 browser-sync start --server --files *
 ```
 </details>
+
+### Electron
+・実行ファイルの作成
+```
+electron-packager ./ sample ––platform=darwin,win32 ––arch=x64 ––version=2.0.0
+```
+
+## パッケージ アンインストール
+```
+npm uninstall パッケージ --save-dev
+npm uninstall パッケージ --save
+```
