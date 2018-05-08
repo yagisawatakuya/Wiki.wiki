@@ -1,3 +1,6 @@
+### チュートリアル
+https://helpx.adobe.com/jp/animate/tutorials.html
+
 ### シンボル化
 ```
 修正 > シンボルに変換
