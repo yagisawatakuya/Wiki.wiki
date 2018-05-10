@@ -23,6 +23,7 @@
 * [[SVG]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/SVG/_edit)
 * [[Firebase]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/firebase/_edit)
 * [[htaccess]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/htaccess/_edit)
+* [[SSL]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/ssl/_edit)
 * [[tool]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/tool/_edit)
 * [[Editor]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/editor/_edit)
 * [[MEMO]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/memo/_edit)
