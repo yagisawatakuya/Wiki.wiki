@@ -14,6 +14,17 @@ Ctrl+T		// テキストをタグで囲う
 heder.header>nav>ul>li*5>a[href=#].test{サンプル$}
 ```
 
+## Visual Studio Code
+
+##ショートカットキー
+```
+Ctrl + R //ファイル・フォルダを開く
+Ctrl + P //すべてのコマンドを開く
+Ctrl + @  //ターミナルを開く
+Ctrl + Shift + C //コマンドプロンプトを開く
+```
+
+
 ## ATOM
 
 ##Docblockr<br>
