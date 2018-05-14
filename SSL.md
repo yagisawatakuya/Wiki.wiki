@@ -108,3 +108,15 @@ function wp_footer_buffer_end() {
 }
 ```
 http://company.miyanavi.net/archives/1302
+
+#### wp_get_attachment_url
+```
+function fix_ssl_attachment_url($url) {
+    if(is_ssl()){
+        $url = preg_replace("/^http:/", "https:", $url);
+    }
+    return $url;
+}
+add_filter("wp_get_attachment_url", "fix_ssl_attachment_url");
+```
+http://takacworks.com/archives/57
