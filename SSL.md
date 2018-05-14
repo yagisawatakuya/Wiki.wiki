@@ -3,6 +3,12 @@
 #### SSL対応手順
 https://nelog.jp/wordpress-ssl
 
+### 一部が安全でない原因
+・wp_head()とwp_footer()
+・画像の絶対パスがhttpの場合
+・formタグのaction
+・wp関数、アイキャッチ画像
+
 #### WordPress で自動的に出力される URL などの修正
 functions.php
 ```
