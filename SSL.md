@@ -109,7 +109,7 @@ function wp_footer_buffer_end() {
 ```
 http://company.miyanavi.net/archives/1302
 
-#### wp_get_attachment_url
+#### wp_get_attachment_url をSSL対応
 ```
 function fix_ssl_attachment_url($url) {
     if(is_ssl()){
