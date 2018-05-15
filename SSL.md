@@ -3,7 +3,7 @@
 #### SSL対応手順
 https://nelog.jp/wordpress-ssl
 
-### 一部が安全でない原因
+#### 一部が安全でない原因
 ・wp_head()とwp_footer()
 ・画像の絶対パスがhttpの場合
 ・formタグのaction
@@ -120,3 +120,18 @@ function fix_ssl_attachment_url($url) {
 add_filter("wp_get_attachment_url", "fix_ssl_attachment_url");
 ```
 http://takacworks.com/archives/57
+
+#### https化によるリダイレクトループを解消する
+wp-config.php
+```
+$_SERVER['HTTPS'] = 'on';
+```
+https://wp-doctor.jp/blog/2016/07/18/wordpress%E3%83%AF%E3%83%BC%E3%83%89%E3%83%97%E3%83%AC%E3%82%B9%E3%81%AE%E3%83%AA%E3%83%80%E3%82%A4%E3%83%AC%E3%82%AF%E3%83%88-%E3%83%AB%E3%83%BC%E3%83%97%E3%81%AE%E5%8E%9F%E5%9B%A0%E3%81%A8/
+
+#### 管理画面での SSL 通信
+wp-config.php
+```
+// SSLによる ログインと管理画面へのアクセスを強制する
+define('FORCE_SSL_ADMIN', true);
+```
+https://wpdocs.osdn.jp/%E7%AE%A1%E7%90%86%E7%94%BB%E9%9D%A2%E3%81%A7%E3%81%AE_SSL_%E9%80%9A%E4%BF%A1
