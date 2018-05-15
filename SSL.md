@@ -135,3 +135,8 @@ wp-config.php
 define('FORCE_SSL_ADMIN', true);
 ```
 https://wpdocs.osdn.jp/%E7%AE%A1%E7%90%86%E7%94%BB%E9%9D%A2%E3%81%A7%E3%81%AE_SSL_%E9%80%9A%E4%BF%A1
+
+#### HTTPSへのサイト移行時に合わせcanonicalの更新が重要
+rel=”canonical”が指すURLがHTTPのままですと、こちらが処理がされてしまう為、<br>
+rel=”canonical”のURLを必ずHTTPSにおきかえる事が推奨されております。<br>
+http://seohopper.jp/staff/canonical201412/
