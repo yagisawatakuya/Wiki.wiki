@@ -24,6 +24,6 @@ $( function($) {
   transform: translate(0,0);
 }
 ```
-http://gimmicklog.main.jp/jquery/581/
-https://haniwaman.com/inview/
+http://gimmicklog.main.jp/jquery/581/<br>
+https://haniwaman.com/inview/<br>
 https://www.ipentec.com/document/jquery-inview
