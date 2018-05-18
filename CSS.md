@@ -169,3 +169,14 @@ transform: scale(-1, 1);
 transform: scale(1, -1);
 ```
 http://blog.yuhiisk.com/archive/2016/09/02/css-flip-horizontal.html
+<br>
+hover　要素以外にも効果をつける
+```
+.parent:hover > div {
+	opacity: 0.5;
+}
+.parent:hover > div:hover {
+	opacity: 1.0;
+}
+```
+http://black-flag.net/css/20110331-2850.html
