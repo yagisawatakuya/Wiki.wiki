@@ -1,4 +1,4 @@
-##### ひらひらJS
+##### ひらひら系 jQuery
 http://cly7796.net/wp/other/examine-how-to-implement-animation-snow-and-petals-fall/<br>
 https://nkmrkisk.com/archives/937<br>
 https://actyway.com/8222<br>
