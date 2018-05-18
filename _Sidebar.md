@@ -4,6 +4,7 @@
 * [[CSS]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/CSS/_edit)
   * [[Flexbox]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/flexbox/_edit)
   * [[CSS Grid]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/css_grid/_edit)
+  * [[CSS Animations]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/css_animations/_edit)
   * [[Gradation]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/gradation/_edit)
   * [[hover]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/gradation/_edit)
   * [[Vendor Prefix]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/hover/_edit)
