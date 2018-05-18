@@ -10,6 +10,7 @@
   100% {transform: rotate(360deg);}
 }
 ```
+https://on-ze.com/archives/510
 
 ##### ひらひらCSSアニメーション
 http://liginc.co.jp/web/html-css/css/154338
