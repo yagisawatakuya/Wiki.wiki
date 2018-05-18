@@ -13,6 +13,7 @@
   * [[Accordion]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/accordion/_edit)
   * [[Scroll Event]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/scroll_event/_edit)
   * [[Tooltip]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/tooltip/_edit)
+  * [[Drop]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/drop/_edit)
 * [[PHP]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/PHP/_edit)
 * [[WordPress]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/WordPress/_edit)
   * [[WooCommerce]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/woocommerce/_edit)
