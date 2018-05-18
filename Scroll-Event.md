@@ -13,6 +13,17 @@ $( function($) {
 });
 </script>
 ```
+```
+.inview {
+  transition: .8s;
+  opacity: 0;
+  transform: translate(0,10px);
+}
+.inview_view {
+  opacity: 1.0;
+  transform: translate(0,0);
+}
+```
 http://gimmicklog.main.jp/jquery/581/
 https://haniwaman.com/inview/
 https://www.ipentec.com/document/jquery-inview
