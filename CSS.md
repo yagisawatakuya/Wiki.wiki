@@ -161,7 +161,6 @@ http://metrograph.jp/gradation_paragraph/<br>
 http://metrograph.jp/css_gradation_paragraph/<br>
 http://gimmicklog.main.jp/jquery/823/<br>
 <br>
-<br>
 反転
 ```
 // 左右反転
@@ -169,3 +168,4 @@ transform: scale(-1, 1);
 // 上下反転
 transform: scale(1, -1);
 ```
+http://blog.yuhiisk.com/archive/2016/09/02/css-flip-horizontal.html
