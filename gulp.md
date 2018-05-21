@@ -1,3 +1,25 @@
+ナチュラルプランツ
+natural_plants
+
+
+npm uninstall autoprefixer --save-dev
+npm uninstall browser-sync --save-dev
+npm uninstall gulp --save-dev
+npm uninstall gulp-cached --save-dev
+npm uninstall gulp-changed --save-dev
+npm uninstall gulp-imageoptim --save-dev
+npm uninstall gulp-plumber --save-dev
+npm uninstall gulp-postcss --save-dev
+npm uninstall gulp-rename --save-dev
+npm uninstall gulp-sass --save-dev
+
+https://gitlab.com/stekwired_group/natural-plants/natural_plants.git
+
+
+npm uninstall autoprefixer browser-sync --save-dev
+
+npm uninstall gulp gulp-cached gulp-changed gulp-imageoptim gulp-plumber gulp-postcss gulp-rename gulp-sass --save-dev
+
 ## node.js
 nodist依存ファイルのアップデート
 ```
