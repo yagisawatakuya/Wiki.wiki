@@ -1,3 +1,7 @@
+##### Can I use - CSS 対応状況 -
+https://caniuse.com/
+
+
 游ゴシック体
 ```
 font-family: "游ゴシック体", "Yu Gothic", YuGothic, 'Hiragino Kaku Gothic Pro', 'ヒラギノ角ゴ Pro W3', Meiryo, メイリオ, sans-serif;
