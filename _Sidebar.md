@@ -8,6 +8,7 @@
   * [[Gradation]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/gradation/_edit)
   * [[hover]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/gradation/_edit)
   * [[Vendor Prefix]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/hover/_edit)
+  * [[font-face]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/font-face/_edit)
 * [[SCSS SASS]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/SCSS-SASS/_edit)
 * [[jQuery]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/jQuery/_edit)
   * [[Accordion]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/accordion/_edit)
