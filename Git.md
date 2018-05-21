@@ -1,6 +1,21 @@
-### Git
+### SSH
+1. テキストコマンドを開く
+2. ssh用のフォルダを作る
+```
+mkdir c:\Users\XXXXX\.ssh
+```
+3. 鍵を生成する
+```
+ssh-keygen
+```
+4. GitHubなどにssh鍵認証ｗｐ登録する
+https://qiita.com/digdagdag/items/9e5c061e7d86e0af9a57
+https://qiita.com/redamoon/items/07e445d1fce360cb5fa3
+http://morizyun.github.io/blog/ssh-key-bitbucket-github/
 
-##### ファイル/ディレクトリの除外
+ 
+
+### ファイル/ディレクトリの除外
 .gitignore 作成
 ```
 # ファイル名
