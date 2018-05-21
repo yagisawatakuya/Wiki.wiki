@@ -31,11 +31,17 @@ npm init -y
 ```
 npm install -D gulp
 npm install gulp --save-dev
+
+// 複数インストール例
+npm install autoprefixer browser-sync gulp gulp-cached gulp-changed gulp-imageoptim gulp-plumber gulp-postcss gulp-rename gulp-sass --save-dev
 ```
 
 ※gulp uninstall 
 ```
 npm uninstall プラグイン名 --save-dev
+
+// 複数アンインストール例
+npm uninstall autoprefixer browser-sync gulp gulp-cached gulp-changed gulp-imageoptim gulp-plumber gulp-postcss gulp-rename gulp-sass --save-dev
 ```
 
 
