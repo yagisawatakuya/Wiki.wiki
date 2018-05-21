@@ -1,3 +1,12 @@
+font-family
+```
+// 游ゴシック体
+font-family: "游ゴシック体", "Yu Gothic", YuGothic, 'Hiragino Kaku Gothic Pro', 'ヒラギノ角ゴ Pro W3', Meiryo, メイリオ, sans-serif;
+
+// 游明朝
+font-family:"游明朝", YuMincho, "ヒラギノ明朝 ProN W3", "Hiragino Mincho ProN", "HG明朝E", "ＭＳ Ｐ明朝", "ＭＳ 明朝", serif;
+```
+
 ### @font-face
 テキストを表示するための独自フォントを指定
 ```
