@@ -1,4 +1,4 @@
-#### CSS Animation
+### CSS Animation
 
 ##### 無限回転
 ```
