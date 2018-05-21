@@ -44,17 +44,44 @@ li:nth-child(Xn):nth-last-child(-n+Y) ~ li {
     /* Add style rules */
 }
 ```
-#### CSSで三角形<br>
+#### デザインのアクセントに使えるラインやボーダー
+https://coliss.com/articles/build-websites/operation/css/css-snippets-for-borders.html
+
+#### ボーダーいろいろ
+https://codepen.io/ibrahimjabbari/pen/ozinB
+https://codepen.io/ibrahimjabbari/pen/ozinB
+https://codepen.io/ibrahimjabbari/pen/ozinB
+
+#### レース
+https://kukuruku.co/post/lace-patterns-in-css/
+
+#### ジグザグ
+https://codepen.io/argo49/pen/ztpvb<br>
+https://codepen.io/HollowMan/pen/uwstc<br>
+https://codepen.io/joeyhoer/pen/EraAu
+
+#### 両脇にライン
+https://codepen.io/jackbrewer/pen/yOPege
+
+#### タイトル背景にグラデーション
+https://codepen.io/murphyrandle/pen/bAjBi
+
+#### グラデーションのボーダー
+https://codepen.io/elifitch/pen/dorXeB
+
+#### CSSで三角形
 https://saruwakakun.com/html-css/reference/speech-bubble<br>
 http://uchimiku-web.blog.jp/archives/64403317.html
 
-#### 囲み枠サンプル<br>
+#### 囲み枠サンプル
 https://saruwakakun.com/html-css/reference/box
+https://codepen.io/SirDaev/pen/dYprKz
 
-#### リボンサンプル<br>
+
+#### リボンサンプル
 https://saruwakakun.com/html-css/reference/ribbon
 
-#### 蛍光ペンサンプル<br>
+#### 蛍光ペンサンプル
 http://plustrick.com/css_marker/
 ```
 strong {
