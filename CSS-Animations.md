@@ -12,5 +12,14 @@
 ```
 https://on-ze.com/archives/510
 
+##### 左右反転・上下反転
+```
+// 左右反転
+transform: scale(-1, 1);
+// 上下反転
+transform: scale(1, -1);
+```
+http://blog.yuhiisk.com/archive/2016/09/02/css-flip-horizontal.html
+
 ##### ひらひらCSSアニメーション
 http://liginc.co.jp/web/html-css/css/154338
