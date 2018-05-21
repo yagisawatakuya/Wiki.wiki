@@ -1,5 +1,3 @@
-### CSS Animation
-
 ##### 無限回転
 ```
 .test {
