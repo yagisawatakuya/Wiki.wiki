@@ -62,34 +62,6 @@ _:-ms-lang(x), _::-webkit-meter-bar,.shorei_mov ul {
 }
 ```
 
-CSS3 Flexbox<br>
-https://liginc.co.jp/web/html-css/css/21024<br>
-・折り返しを許可
-```
--webkit-flex-wrap: wrap;
-flex-wrap: wrap;
-```
-・並ぶ順序逆
-```
--webkit-box-direction: reverse;
--ms-flex-direction: row-reverse;
-flex-direction: row-reverse;
-```
-IE9でFlexboxが使えるjs
-```
-<script src="https://code.jquery.com/jquery-3.2.1.min.js"></script>
-<!--[if lte IE 9]>
-<script src="flexibility.js"></script>
-<script>
-    $(function(){
-        flexibility(document.documentElement);
-    });
-</script>
-<![endif]-->
-```
-https://github.com/jonathantneal/flexibility<br>
-<br>
-
 CSSで三角形<br>
 https://saruwakakun.com/html-css/reference/speech-bubble<br>
 http://uchimiku-web.blog.jp/archives/64403317.html
