@@ -11,9 +11,18 @@ font-family:"游明朝", YuMincho, "ヒラギノ明朝 ProN W3", "Hiragino Minch
 テキストを表示するための独自フォントを指定
 ```
 @font-face {
-  font-family: "Open Sans";
-  src: url("/fonts/OpenSans-Regular-webfont.woff2") format("woff2"),
-       url("/fonts/OpenSans-Regular-webfont.woff") format("woff");
+  font-family: "DINCondensed-Bold";
+  font-weight: 700;
+  font-style: normal;
+  src:
+    url(fonts/DINCondBold/DINCondBold.eot?#iefix) format("embedded-opentype"),
+    url(fonts/DINCondBold/DINCondBold.woff) format("woff"),
+    url(fonts/DINCondBold/DINCondBold.ttf) format("truetype"),
+    url(fonts/DINCondBold/DINCondBold.svg#DINCondBold) format("svg");
+}
+
+body {
+  font-family: "DINCondensed-Bold";
 }
 ```
 
