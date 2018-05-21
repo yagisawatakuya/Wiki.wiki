@@ -8,9 +8,9 @@ mkdir c:\Users\XXXXX\.ssh
 ```
 ssh-keygen
 ```
-4. GitHubなどにssh鍵認証ｗｐ登録する
-https://qiita.com/digdagdag/items/9e5c061e7d86e0af9a57
-https://qiita.com/redamoon/items/07e445d1fce360cb5fa3
+4. GitHubなどにssh鍵認証を登録する<br>
+https://qiita.com/digdagdag/items/9e5c061e7d86e0af9a57<br>
+https://qiita.com/redamoon/items/07e445d1fce360cb5fa3<br>
 http://morizyun.github.io/blog/ssh-key-bitbucket-github/
 
  
