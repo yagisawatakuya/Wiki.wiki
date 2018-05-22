@@ -10,7 +10,6 @@
   * [[Vendor Prefix]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/hover/_edit)
   * [[Font]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/font-face/_edit)
 * [[SCSS SASS]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/SCSS-SASS/_edit)
-  * [[Compass]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/compass/_edit)
 * [[jQuery]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/jQuery/_edit)
   * [[Accordion]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/accordion/_edit)
   * [[Scroll Event]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/scroll_event/_edit)
