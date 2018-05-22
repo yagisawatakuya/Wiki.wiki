@@ -1,19 +1,39 @@
 ### SSH鍵認証
-1. テキストコマンドを開く
-2. ssh用のフォルダを作る
+
+##### 用意するもの
+・id_rsa.pub（SSH公開鍵）<br>
+・id_rsa（OpenSSHキー）<br>
+・id_rsa.ppk（秘密鍵）<br>
+<br>
+##### Sourcetreeの場合
+・「ツール」→「SSHキーの作成/インポート」を選択<br>
+・「Generate」を選択して、緑のゲージの下の空欄で適当にマウスを動かします。<br>
+マウスを動かしたランダム性からキーが作成されるようです。<br>
+・SSH秘密鍵を保存する<br>
+　> 「Save private key」ボタンをクリックして、「C:\Users\ユーザー名\.ssh」に「id_rsa.ppk」をいれる<br>
+・SSH公開鍵を保存する<br>
+　> 「Public key for pasting into OpenSSH authorized_keys file:」以下の領域内をコピー、新規作成した空ファイルにそれをペーストして「id_rsa.pub」保存。.sshフォルダにいれる。
+・OpenSSHキーを保存する<br>
+　> 「Conversions」から「Export OpenSSH key」も選択する。「id_rsa」を.sshフォルダにいれる。<br>
+・SSHキーを登録する<br>
+　> 「ツール」→「オプション」→「SSHクライアント設定」→「SSHキー」を選択する。<br>
+　　「OpenSSH」に変更する<br>
+　　「id_rsa」を選択する<br>
+<br>
+##### GitLabへSSH認証キー（公開鍵）を登録する
+・「Settings」→「User Settings」→「SSH Keys」→「SSH認証キー登録」<br>
+・公開鍵をコピペ<br>
+<br>
+##### sh用のフォルダを作る
 ```
 mkdir c:\Users\XXXXX\.ssh
 ```
-3. 鍵を生成する
-```
-ssh-keygen
-```
-4. GitHubなどにssh鍵認証を登録する<br>
-https://qiita.com/digdagdag/items/9e5c061e7d86e0af9a57<br>
-https://qiita.com/redamoon/items/07e445d1fce360cb5fa3<br>
-http://morizyun.github.io/blog/ssh-key-bitbucket-github/
+<br>
+https://qiita.com/CUTBOSS/items/462a2ed28d264aeff7d5<br>
+https://qiita.com/CUTBOSS/items/84a0f26ee271c635043a<br>
+https://qiita.com/wappaboy/items/a15fd758450036fc9760<br>
+<br>
 
- 
 
 ### ファイル/ディレクトリの除外
 .gitignore 作成
