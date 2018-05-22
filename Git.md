@@ -29,3 +29,7 @@ sample.html
 work/
 ```
 https://techacademy.jp/magazine/10179
+
+
+### 破棄
+修正前の状態に戻す
