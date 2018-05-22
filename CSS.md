@@ -8,6 +8,10 @@ body {
   -webkit-text-size-adjust: 100%;
 }
 ```
+#### 影内側
+```
+box-shadow: 0 0 0 10px #000 inset;
+```
 
 #### 天地中央
 ```
