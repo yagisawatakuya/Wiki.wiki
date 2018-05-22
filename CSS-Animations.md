@@ -19,5 +19,8 @@ transform: scale(1, -1);
 ```
 http://blog.yuhiisk.com/archive/2016/09/02/css-flip-horizontal.html
 
+##### オーバレイサンプル
+https://www.nxworld.net/tips/10-css-overlay-effects.html
+
 ##### ひらひらCSSアニメーション
 http://liginc.co.jp/web/html-css/css/154338
