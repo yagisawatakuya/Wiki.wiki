@@ -4,7 +4,7 @@
 ・id_rsa.pub（SSH公開鍵）<br>
 ・id_rsa（OpenSSHキー）<br>
 ・id_rsa.ppk（秘密鍵）<br>
-<br>
+* aaa
 #### Sourcetreeの場合
 ・「ツール」→「SSHキーの作成/インポート」を選択<br>
 ・「Generate」を選択して、緑のゲージの下の空欄で適当にマウスを動かします。<br>
