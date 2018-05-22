@@ -6,16 +6,16 @@
 ・id_rsa.ppk（秘密鍵）<br>
 <br>
 #### Sourcetreeの場合
-・<strong>「ツール」→「SSHキーの作成/インポート」を選択</strong><br>
-・<strong>「Generate」を選択して、緑のゲージの下の空欄で適当にマウスを動かします。</strong><br>
+・「ツール」→「SSHキーの作成/インポート」を選択<br>
+・「Generate」を選択して、緑のゲージの下の空欄で適当にマウスを動かします。<br>
 マウスを動かしたランダム性からキーが作成されるようです。<br>
-・<strong>SSH秘密鍵を保存する</strong><br>
+・SSH秘密鍵を保存する<br>
 「Save private key」ボタンをクリックして、「C:\Users\ユーザー名\.ssh」に「id_rsa.ppk」をいれる<br>
-・<strong>SSH公開鍵を保存する</strong><br>
+・SSH公開鍵を保存する<br>
 「Public key for pasting into OpenSSH authorized_keys file:」以下の領域内をコピー、新規作成した空ファイルにそれをペーストして「id_rsa.pub」保存。.sshフォルダにいれる。
-・<strong>OpenSSHキーを保存する</strong><br>
+・OpenSSHキーを保存する<br>
 「Conversions」から「Export OpenSSH key」も選択する。「id_rsa」を.sshフォルダにいれる。<br>
-・<strong>SSHキーを登録する</strong><br>
+・SSHキーを登録する<br>
 「ツール」→「オプション」→「SSHクライアント設定」→「SSHキー」を選択する。<br>
 「OpenSSH」に変更する<br>
 「id_rsa」を選択する<br>
