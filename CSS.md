@@ -62,6 +62,7 @@ https://codepen.io/joeyhoer/pen/EraAu
 
 #### 両脇にライン
 https://codepen.io/jackbrewer/pen/yOPege
+https://theorthodoxworks.com/web-design/transparent-both-ends-of-the-border-css/
 
 #### タイトル背景にグラデーション
 https://codepen.io/murphyrandle/pen/bAjBi
@@ -77,6 +78,8 @@ http://uchimiku-web.blog.jp/archives/64403317.html
 https://saruwakakun.com/html-css/reference/box
 https://codepen.io/SirDaev/pen/dYprKz
 
+#### ボタンサンプル
+https://saruwakakun.com/html-css/reference/buttons
 
 #### リボンサンプル
 https://saruwakakun.com/html-css/reference/ribbon
