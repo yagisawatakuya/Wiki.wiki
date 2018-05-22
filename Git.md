@@ -1,11 +1,11 @@
 ### SSH鍵認証
 
-##### 用意するもの
+#### 用意するもの
 ・id_rsa.pub（SSH公開鍵）<br>
 ・id_rsa（OpenSSHキー）<br>
 ・id_rsa.ppk（秘密鍵）<br>
 <br>
-##### Sourcetreeの場合
+#### Sourcetreeの場合
 ・「ツール」→「SSHキーの作成/インポート」を選択<br>
 ・「Generate」を選択して、緑のゲージの下の空欄で適当にマウスを動かします。<br>
 マウスを動かしたランダム性からキーが作成されるようです。<br>
@@ -20,11 +20,11 @@
 　　「OpenSSH」に変更する<br>
 　　「id_rsa」を選択する<br>
 <br>
-##### GitLabへSSH認証キー（公開鍵）を登録する
+#### GitLabへSSH認証キー（公開鍵）を登録する
 ・「Settings」→「User Settings」→「SSH Keys」→「SSH認証キー登録」<br>
 ・公開鍵をコピペ<br>
 <br>
-##### sh用のフォルダを作る
+#### sh用のフォルダを作る
 ```
 mkdir c:\Users\XXXXX\.ssh
 ```
