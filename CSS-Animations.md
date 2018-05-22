@@ -1,3 +1,13 @@
+##### 回転
+```
+// rotate(回転角度)
+// rotateX(回転角度)
+// rotateY(回転角度)
+// rotateZ(回転角度)
+// rotate3d(数値, 数値, 数値, 回転角度)
+transform: rotate(-45deg);
+```
+
 ##### 無限回転
 ```
 .test {
