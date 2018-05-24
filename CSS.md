@@ -1,3 +1,5 @@
+width: calc(33.333% - 20px);
+
 #### Can I use - CSS 対応状況 -
 https://caniuse.com/
 
