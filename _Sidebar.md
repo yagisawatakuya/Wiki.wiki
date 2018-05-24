@@ -11,6 +11,7 @@
   * [[Font]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/font-face/_edit)
 * [[SCSS SASS]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/SCSS-SASS/_edit)
 * [[jQuery]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/jQuery/_edit)
+  * [[Slide]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/slide/_edit)
   * [[Accordion]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/accordion/_edit)
   * [[Scroll Event]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/scroll_event/_edit)
   * [[Tooltip]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/tooltip/_edit)
