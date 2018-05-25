@@ -38,3 +38,28 @@ http://liginc.co.jp/web/html-css/css/154338
 ##### ウネウネ動く円
 https://q-az.net/css-uneune-circle/
 
+```
+@keyframes uneune {
+
+  0% {
+    border-radius: 60% 50% 70% 80% / 50% 60% 50% 70%; 
+  }
+
+  25% {
+    border-radius: 70% 60% 60% 90% / 70% 80% 40% 90%; 
+  }
+
+  50% {
+    border-radius: 60% 40% 70% 60% / 40% 60% 50% 60%; 
+  }
+
+  75% {
+    border-radius: 90% 60% 40% 70% / 70% 50% 80% 40%; 
+  }
+
+  100% {
+    border-radius: 60% 50% 70% 80% / 50% 60% 50% 70%; 
+  }
+}
+```
+
