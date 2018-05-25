@@ -63,3 +63,7 @@ https://q-az.net/css-uneune-circle/
 }
 ```
 
+##### 変化が始まる時間を指定
+```
+transition-delay: 1s;
+```
