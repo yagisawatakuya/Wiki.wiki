@@ -156,3 +156,9 @@ _:-ms-lang(x), _::-webkit-meter-bar,.shorei_mov ul {
      margin-top: 30px; /* Edge */
 }
 ```
+
+#### テキストシャドウ
+```
+text-shadow: black 1px 1px 0px, black -1px 1px 0px,
+             black 1px -1px 0px, black -1px -1px 0px;
+```
