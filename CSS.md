@@ -1,5 +1,3 @@
-width: calc(33.333% - 20px);
-
 #### Can I use - CSS 対応状況 -
 https://caniuse.com/
 
@@ -167,3 +165,11 @@ text-shadow: black 1px 1px 0px, black -1px 1px 0px,
 Media Queries無しでレスポンシブ<br>
 https://coliss.com/articles/build-websites/operation/css/how-to-use-minmax.html<br>
 https://bitsofco.de/how-the-minmax-function-works/
+
+
+#### calc()
+```
+width: calc(33.333% - 20px);
+```
+http://unitopi.com/css3-calc/
+https://codepen.io/dashboard/
