@@ -10,3 +10,8 @@ https://coliss.com/articles/build-websites/operation/work/makes-it-easy-to-user-
 https://www.invisionapp.com/home <br>
 デザインレビューが恐ろしいほど捗ります！ <br>
 https://webkikaku.co.jp/blog/webservices/invison/ <br>
+
+### PageSpeed Insights (with PNaCl)
+https://chrome.google.com/webstore/detail/pagespeed-insights-with-p/lanlbpjbalfkflkhegagflkgcfklnbnh?hl=ja
+・使い方
+Developer tools > Page Speed > START ANALYZING
