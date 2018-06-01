@@ -22,3 +22,22 @@ require valid-user
 admin:yExaSiqDuWObk
 ```
 http://www.luft.co.jp/cgi/htpasswd.php
+
+
+## ブラウザのキャッシュ
+```
+// 例
+<IfModule mod_expires.c>
+# キャッシュの有効期限を設定
+ExpiresActive On
+ExpiresByType text/css "access plus 1 months"
+ExpiresByType text/javascript "access plus 1 months"
+ExpiresByType text/x-javascript "access 1 months"
+ExpiresByType image/gif "access plus 1 months"
+ExpiresByType image/jpeg "access plus 1 months"
+ExpiresByType image/png "access plus 1 months"
+ExpiresByType image/jpg "access plus 1 months"
+ExpiresByType application/x-javascript "access plus 1 months"
+ExpiresByType application/javascript "access plus 1 months"
+</ifModule>
+```
