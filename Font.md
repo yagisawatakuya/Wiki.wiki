@@ -53,4 +53,5 @@ https://www.tam-tam.co.jp/tipsnote/html_css/post13175.html<br>
 https://www.fontconverter.org/
 
 #### ##Webフォントサブセット化
-https://heysho.com/webfont/
+https://heysho.com/webfont/<br>
+http://brian.hatenablog.jp/entry/how-to-set-web-fonts
