@@ -52,13 +52,13 @@ https://qiita.com/umeume66/items/01291353fc43c17da992<br>
 https://www.tam-tam.co.jp/tipsnote/html_css/post13175.html<br>
 
 #### ##Webフォントサブセット化
-##サブセットフォントメーカー
+##サブセットフォントメーカー<br>
 https://opentype.jp/subsetfontmk.htm
 
-##WOFFコンバータ
+##WOFFコンバータ<br>
 https://opentype.jp/woffconv.htm
 
-##サイト
+##サイト<br>
 https://www.fontconverter.org
 
 参考サイト<br>
