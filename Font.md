@@ -27,6 +27,27 @@ body {
 ```
 
 #### ##Google Fonts「Noto Serif CJK JP」設置方法
+
+```
+@font-face {
+  font-family: 'Noto Serif JP';
+  font-style: normal;
+  src: local("NotoSerifCJKjp-Regular.otf"), local("NotoSerifJP-Regular.otf"), url("../fonts/NotoSerifJP-Regular.woff2") format("woff2"), url("../fonts/NotoSerifJP-Regular.woff") format("woff");
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: 'Noto Serif JP';
+  font-style: normal;
+  src: local("NotoSerifCJKjp-Bold.otf"), local("NotoSerifJP-Bold.otf"), url("../fonts/NotoSerifJP-Bold.woff2") format("woff2"), url("../fonts/NotoSerifJP-Bold.woff") format("woff");
+  font-weight: 700;
+}
+```
+実例<br>
+http://text.baldanders.info/remark/2017/12/installing-noto-serif-jp-in-www_baldanders_info/<br>
+http://www.baldanders.info/<br>
+<br>
+参考サイト<br>
 https://qiita.com/umeume66/items/01291353fc43c17da992<br>
 https://www.tam-tam.co.jp/tipsnote/html_css/post13175.html<br>
 https://www.fontconverter.org/
