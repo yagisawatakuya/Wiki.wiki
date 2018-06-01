@@ -32,15 +32,23 @@ body {
 @font-face {
   font-family: 'Noto Serif JP';
   font-style: normal;
-  src: local("NotoSerifCJKjp-Regular.otf"), local("NotoSerifJP-Regular.otf"), url("../fonts/NotoSerifJP-Regular.woff2") format("woff2"), url("../fonts/NotoSerifJP-Regular.woff") format("woff");
   font-weight: 400;
+  src: local("NotoSerifCJKjp-Regular.otf"),
+       local("NotoSerifJP-Regular.otf"),
+       url('../fonts/NotoSerifJP-Regular.woff2') format('woff2'),
+       url('../fonts/NotoSerifJP-Regular.woff') format('woff');
+  font-display: swap;
 }
 
 @font-face {
   font-family: 'Noto Serif JP';
   font-style: normal;
-  src: local("NotoSerifCJKjp-Bold.otf"), local("NotoSerifJP-Bold.otf"), url("../fonts/NotoSerifJP-Bold.woff2") format("woff2"), url("../fonts/NotoSerifJP-Bold.woff") format("woff");
   font-weight: 700;
+  src: local("NotoSerifCJKjp-Bold.otf"),
+       local("NotoSerifJP-Bold.otf"),
+       url('../fonts/NotoSerifJP-Bold.woff2') format('woff2'),
+       url('../fonts/NotoSerifJP-Bold.woff') format('woff');
+  font-display: swap;
 }
 ```
 実例<br>
