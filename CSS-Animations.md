@@ -67,3 +67,6 @@ https://q-az.net/css-uneune-circle/
 ```
 transition-delay: 1s;
 ```
+
+##### 水の波紋っぽいエフェクト
+http://kachibito.net/css/css-ripple-effect
