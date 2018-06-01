@@ -50,6 +50,7 @@ http://www.baldanders.info/<br>
 参考サイト<br>
 https://qiita.com/umeume66/items/01291353fc43c17da992<br>
 https://www.tam-tam.co.jp/tipsnote/html_css/post13175.html<br>
+https://blog.jxck.io/entries/2016-03-14/web-font-noto-sans.html
 
 #### ##Webフォントサブセット化
 ##サブセットフォントメーカー<br>
