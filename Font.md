@@ -51,3 +51,6 @@ http://www.baldanders.info/<br>
 https://qiita.com/umeume66/items/01291353fc43c17da992<br>
 https://www.tam-tam.co.jp/tipsnote/html_css/post13175.html<br>
 https://www.fontconverter.org/
+
+#### ##Webフォントサブセット化
+https://heysho.com/webfont/
