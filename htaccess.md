@@ -25,8 +25,8 @@ http://www.luft.co.jp/cgi/htpasswd.php
 
 
 ## ブラウザのキャッシュ
+.htaccess
 ```
-// 例
 <IfModule mod_expires.c>
 # キャッシュの有効期限を設定
 ExpiresActive On
