@@ -29,7 +29,7 @@ gulp.task('server', () => {
   });
 });
 ```
-・対象ディレクトリとインデックスファイルの指定
+・ローカル共有
 ```
       Local: http://localhost:3000
     External: http://192.168.0.57:3000
