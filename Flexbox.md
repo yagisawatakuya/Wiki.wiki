@@ -11,6 +11,16 @@ flex-wrap: wrap;
 -ms-flex-direction: row-reverse;
 flex-direction: row-reverse;
 ```
+#### アイテムを均等に分散する
+```
+justify-content: space-between
+```
+
+#### アイテムを中央付近に配置する
+```
+align-items: center; 
+```
+
 #### IE9でFlexboxが使えるjs
 ```
 <script src="https://code.jquery.com/jquery-3.2.1.min.js"></script>
