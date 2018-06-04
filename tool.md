@@ -15,3 +15,6 @@ https://webkikaku.co.jp/blog/webservices/invison/ <br>
 https://chrome.google.com/webstore/detail/pagespeed-insights-with-p/lanlbpjbalfkflkhegagflkgcfklnbnh?hl=ja
 ・使い方
 Developer tools > Page Speed > START ANALYZING
+
+### Chrome 67でアップデートされたデベロッパーツール
+https://coliss.com/articles/browser/chrome/devtools-new-features-in-chrome67.html
