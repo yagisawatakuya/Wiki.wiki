@@ -1,4 +1,4 @@
-### css ⇔ Scss　ディレクトリをリネーム
+### ディレクトリをリネーム
 ・gulp-rename インストール
 ```
 npm install gulp-rename --save-dev
