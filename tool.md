@@ -18,3 +18,9 @@ Developer tools > Page Speed > START ANALYZING
 
 ### Chrome 67でアップデートされたデベロッパーツール
 https://coliss.com/articles/browser/chrome/devtools-new-features-in-chrome67.html
+
+### Font-familyメーカー
+https://saruwakakun.com/font-family
+
+### アイキャッチ画像サイズチェッカー
+https://saruwakakun.com/it/seo/eyecatch
