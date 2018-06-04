@@ -1,4 +1,7 @@
 ### ディレクトリをリネーム
+##gulp-rename
+https://www.npmjs.com/package/gulp-plumber<br>
+<br>
 ・gulp-rename インストール
 ```
 npm install gulp-rename --save-dev
