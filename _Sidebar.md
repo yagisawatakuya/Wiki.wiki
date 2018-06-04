@@ -1,3 +1,29 @@
+var gulp          = require('gulp');
+var gzip          = require('gulp-gzip');
+var test01      = './test01/**/*.{css,js}';
+var test01_gzip = './test01/';
+var test02      = './test02/**/*.{css,js}';
+var test02_gzip = './test02/';
+
+gulp.task('gzip', () => {
+
+  gulp.src(test01)
+    .pipe(gzip())
+    .pipe(gulp.dest(test01_gzip));
+  
+  gulp.src(test02)
+    .pipe(gzip())
+    .pipe(gulp.dest(test02_gzip));
+
+});
+
+gulp.task('watch', () => {
+  gulp.watch([test01, test02], ['gzip']);
+});
+
+gulp.task('default', ['watch', 'gzip']);
+
+
 * [[Home]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/Home/_edit)
 * [[Bookmark]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/Bookmark/_edit)
 * [[HTML]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/HTML/_edit)
@@ -34,6 +60,7 @@
   * [[gulp-autoprefixer]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/gulp-autoprefixer/_edit)
   * [[gulp-cached]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/gulp-cached/_edit)
   * [[gulp-browserSync]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/browserSync/_edit)
+  * [[gulp-tinypng-compres]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/browserSync/_edit)
 * [[Compass]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/compass/_edit)
 * [[SVG]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/SVG/_edit)
 * [[Firebase]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/firebase/_edit)
