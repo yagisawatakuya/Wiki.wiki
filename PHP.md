@@ -128,11 +128,11 @@ function branch($branch) {
 ### foreachで繰り返す回数を指定する
 ```
 $i = 0;
-    foreach ($infos as $info) {
-      if($i >= 3){
-        break;
-      }
-      echo $visit_info['date'];
-      $i++;
-    }
+foreach ($infos as $info) {
+  if($i >= 3){
+    break;
+  }
+  echo $visit_info['date'];
+  $i++;
+}
 ```
