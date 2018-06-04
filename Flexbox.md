@@ -1,4 +1,11 @@
 ### CSS3 Flexbox<br>
+```
+display: -webkit-flex;
+display: -moz-flex;
+display: -ms-flex;
+display: -o-flex;
+display: flex;
+```
 https://liginc.co.jp/web/html-css/css/21024<br>
 #### 折り返しを許可
 ```
