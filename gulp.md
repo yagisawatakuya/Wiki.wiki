@@ -132,7 +132,7 @@ gulp.task('server-reload', () => {
 
 <hr>
 
-## MEMO
+### MEMO
 1. HTML一式をローカルにコピー
 2. コマンドラインで"npm install -g gulp-cli"を実行し、PC（グローバル）にgulpをインストール
 3. cdコマンドでローカルのHTMLフォルダに移動
@@ -151,6 +151,20 @@ https://qiita.com/toshihirock/items/b6d8193f83d5d6ee2002<br>
 https://qiita.com/morishitter/items/46c751b9df09eeef2d7e<br>
 https://qiita.com/youthkee/items/f456fb5730655cc8f9c2
 
+### 特定のディレクトリやファイルを対象から除外する方法
+https://www.nxworld.net/services-resource/gulp-exclude-files-and-directories-task.html
+```
+gulp.task('ejs', function() {
+  gulp.src(['src/ejs/**/*.ejs', '!src/ejs/**/_*.ejs'])
+      .pipe(ejs({}, {ext: '.html'}))
+      .pipe(gulp.dest('dist'))
+});
+```
+
+### 配列
+```
+gulp.src(['★★', '★★'])
+```
 
 
 ### Electron
