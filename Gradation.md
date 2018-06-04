@@ -53,3 +53,15 @@ http://www.colorzilla.com/gradient-editor/
 ```
 http://work.lifemake.design/entry/2017/06/01/180000<br>
 https://gradientbuttons.colorion.co/
+
+
+### 文字をグラデーション
+```
+.sample {
+  background: #333;
+  background: -webkit-linear-gradient(top, #6db3f2 0%,#54a3ee 50%,#3690f0 51%,#1e69de 100%);
+  -webkit-text-fill-color: transparent;
+  -webkit-background-clip: text;
+}
+```
+https://www.yuu-diaryblog.com/2017/03/14/post-10035/
