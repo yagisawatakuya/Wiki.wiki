@@ -1,5 +1,5 @@
 ### gulp-gzip
-・gzip圧縮
+・gzip圧縮<br>
 https://www.npmjs.com/package/gulp-gzip
 
 ```
