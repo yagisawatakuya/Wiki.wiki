@@ -8,7 +8,7 @@ npm install gulp-cached --save-dev
 // プラグインを読み込む
 var cache = require('gulp-cached');
 ```
-・gulp.task("scss", () => {の中に記述
+・gulp.task("○○○", () => {の中に記述
 ```
 .pipe(cache('sass'))
 ```
