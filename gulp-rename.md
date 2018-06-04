@@ -11,7 +11,7 @@ npm install gulp-rename --save-dev
 // プラグインを読み込む
 var rename = require( 'gulp-rename' );
 ```
-・gulp.task("scss", () => {の中に記述
+・gulp.task("**", () => {の中に記述
 ```
 .pipe(rename((path) => {
   path.dirname = path.dirname.replace('scss', 'css');
