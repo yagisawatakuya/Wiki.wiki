@@ -11,8 +11,8 @@ npm install gulp-postcss --save-dev
 var autoprefixer = require('autoprefixer');
 var postcss = require('gulp-postcss');
 ```
-例
 ```
+// 例
 .pipe(postcss([
   autoprefixer({
     browsers: [
