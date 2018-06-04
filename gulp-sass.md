@@ -9,10 +9,11 @@ npm install gulp-sass --save-dev
 var sass = require('gulp-sass');
 ```
 ```
+// gulp で実行
 gulp.task('default', ['watch', 'scss']);
 ```
 ```
-// 自動コンパイル
+// 監視
 gulp.task('watch', () => {
   gulp.watch(`./src/**/scss/**/*.scss`, ['scss']);
 });
