@@ -33,6 +33,7 @@
   * [[gulp-plumber]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/gulp-plumber/_edit)
   * [[gulp-autoprefixer]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/gulp-autoprefixer/_edit)
   * [[gulp-cached]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/gulp-cached/_edit)
+  * [[gulp-gzip]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/gulp-gzip/_edit)
   * [[gulp-browserSync]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/browserSync/_edit)
   * [[gulp-tinypng-compres]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/browserSync/_edit)
 * [[Compass]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/compass/_edit)
