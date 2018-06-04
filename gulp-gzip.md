@@ -6,9 +6,9 @@ https://www.npmjs.com/package/gulp-gzip
 var gulp          = require('gulp');
 var gzip          = require('gulp-gzip');
 var test01      = './test01/**/*.{css,js}';
-var test01_gzip = './test01/';
-var test02      = './test02/**/*.{css,js}';
-var test02_gzip = './test02/';
+var test01_gzip = './**/';
+var test02      = './**/**/*.{css,js}';
+var test02_gzip = './**/';
 
 gulp.task('gzip', () => {
 
