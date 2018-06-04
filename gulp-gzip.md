@@ -28,3 +28,4 @@ gulp.task('watch', () => {
 
 gulp.task('default', ['watch', 'gzip']);
 ```
+参考：https://developer.a-blogcms.jp/blog/sitespeed2.html
