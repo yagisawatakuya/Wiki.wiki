@@ -1,0 +1,14 @@
+### エラー時にwatchを止めない
+・gulp-plumber インストール
+```
+npm install gulp-plumber --save-dev
+```
+・gulpfile.jsに下記記述
+```
+// プラグインを読み込む
+var rename = require( 'gulp-rename');
+```
+・gulp.task("scss", () => {の中に記述
+```
+.pipe(plumber())
+```
