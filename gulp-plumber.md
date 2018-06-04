@@ -1,5 +1,5 @@
 ### エラー時にwatchを止めない
-https://www.npmjs.com/package/gulp-plumber<br?
+https://www.npmjs.com/package/gulp-plumber<br>
 ・gulp-plumber インストール
 ```
 npm install gulp-plumber --save-dev
