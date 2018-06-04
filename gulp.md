@@ -334,7 +334,7 @@ gulp.task('tinypng', function () {
 ```
 参考：https://kuroeveryday.blogspot.jp/2015/10/gulp-tinypng-compress.html
 
-### BrowserSync install
+### BrowserSync（ブラウザシンク）
 <details>
 参考：https://qiita.com/niusounds/items/a95978f9a1cb328d3021
 
