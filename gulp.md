@@ -158,9 +158,3 @@ https://qiita.com/youthkee/items/f456fb5730655cc8f9c2
 ```
 electron-packager ./ sample ––platform=darwin,win32 ––arch=x64 ––version=2.0.0
 ```
-
-## パッケージ アンインストール
-```
-npm uninstall パッケージ --save-dev
-npm uninstall パッケージ --save
-```
