@@ -149,7 +149,8 @@ https://blog.mismithportfolio.com/web/20160911postcss<br>
 http://cly7796.net/wp/other/to-copy-the-development-directory-in-gulp/<br>
 https://qiita.com/toshihirock/items/b6d8193f83d5d6ee2002<br>
 https://qiita.com/morishitter/items/46c751b9df09eeef2d7e<br>
-https://qiita.com/youthkee/items/f456fb5730655cc8f9c2
+https://qiita.com/youthkee/items/f456fb5730655cc8f9c2<br>
+http://book2.scss.jp/code/c5/05.html
 
 ### 特定のディレクトリやファイルを対象から除外する方法
 https://www.nxworld.net/services-resource/gulp-exclude-files-and-directories-task.html
