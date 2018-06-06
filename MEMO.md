@@ -16,6 +16,8 @@ Mobile Capture Full Size Screen を選択
 ```
 Ctrl + Shift + O
 ```
+定型文が入力できるようになるアドオン<br>
+http://www.koikikukan.com/archives/2012/09/06-012345.php
 
 
 ## 「別のプログラムが～」が表示されたときにどのプログラムがつかんでいるのか確認する方法
