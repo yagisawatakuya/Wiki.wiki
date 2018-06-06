@@ -9,6 +9,7 @@
   * [[hover]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/gradation/_edit)
   * [[Vendor Prefix]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/hover/_edit)
   * [[Font]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/font-face/_edit)
+  * [[icon]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/icon/_edit)
 * [[SCSS SASS]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/SCSS-SASS/_edit)
 * [[jQuery]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/jQuery/_edit)
   * [[Slide]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/slide/_edit)
