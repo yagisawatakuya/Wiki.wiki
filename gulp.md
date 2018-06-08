@@ -133,13 +133,19 @@ gulp.task('server-reload', () => {
 <hr>
 
 ### MEMO
-1. HTML一式をローカルにコピー
-2. コマンドラインで"npm install -g gulp-cli"を実行し、PC（グローバル）にgulpをインストール
-3. cdコマンドでローカルのHTMLフォルダに移動
-4. "npm install"を実行し、プロジェクトの依存パッケージをダウンロード
-5. "gulp"を実行しファイル監視を開始
-6. "src"フォルダの内容を編集
-7. "dist"フォルダに出力されたファイルをFTPでアップロード
+1. プロジェクトフォルダを用意
+2. コマンドラインを開く
+3. PC（グローバル）にgulpをインストール
+```
+npm install -g gulp-cli
+もしくは
+sudo npm install --global gulp-cli
+```
+4. cdコマンドでローカルのHTMLフォルダに移動
+5. "npm install"を実行し、プロジェクトの依存パッケージをダウンロード
+6. "gulp"を実行しファイル監視を開始
+7. "src"フォルダの内容を編集
+8. "dist"フォルダに出力されたファイルをFTPでアップロード
 
 ### 参考
 http://horicdesign.com/gulp/entry-194.html<br>
