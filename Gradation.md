@@ -65,3 +65,7 @@ https://gradientbuttons.colorion.co/
 }
 ```
 https://www.yuu-diaryblog.com/2017/03/14/post-10035/
+
+### CSSグラデーションを使ったデザインパーツサンプル
+参考：https://www.nxworld.net/tips/design-parts-using-css-gradient.html
+DEMO：https://codepen.io/nxworld/full/BjXrzR
