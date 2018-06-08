@@ -25,6 +25,17 @@ http://www.koikikukan.com/archives/2012/09/06-012345.php
 タスクマネージャー > 詳細 > パフォーマンス > リソースモニターを開く > CPU > ハンドルの検索
 ```
 
+## start（バッチファイルやサブルーチンの呼び出し）
+参考：http://jj-blues.com/cms/command-start/
+・start.bat
+```
+// gulp実行
+cd /d %~dp0
+cmd /k gulp
+```
+
+
+
 ## その他メモ
 チャットワークのChromeアプリがありましたので共有します。<br />
 インストールすると、Chrome上で別アプリが動いているように使えます。<br />
