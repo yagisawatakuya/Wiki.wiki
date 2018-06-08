@@ -124,18 +124,6 @@ http://metrograph.jp/gradation_paragraph/<br>
 http://metrograph.jp/css_gradation_paragraph/<br>
 http://gimmicklog.main.jp/jquery/823/<br>
 
-
-#### hover　要素以外にも効果をつける
-```
-.parent:hover > div {
-	opacity: 0.5;
-}
-.parent:hover > div:hover {
-	opacity: 1.0;
-}
-```
-http://black-flag.net/css/20110331-2850.html
-
 #### IE用ハック
 ```
 :root .shorei_mov ul {
