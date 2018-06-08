@@ -65,4 +65,4 @@ table td {
     }
 }
 ```
-DEMO:https://codepen.io/AllThingsSmitty/pen/MyqmdM
+DEMO：https://codepen.io/AllThingsSmitty/pen/MyqmdM
