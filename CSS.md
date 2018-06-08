@@ -8,10 +8,6 @@ body {
   -webkit-text-size-adjust: 100%;
 }
 ```
-#### 影内側
-```
-box-shadow: 0 0 0 10px #000 inset;
-```
 
 #### 天地中央
 ```
@@ -153,12 +149,6 @@ http://black-flag.net/css/20110331-2850.html
 _:-ms-lang(x), _::-webkit-meter-bar,.shorei_mov ul {
      margin-top: 30px; /* Edge */
 }
-```
-
-#### テキストシャドウ
-```
-text-shadow: black 1px 1px 0px, black -1px 1px 0px,
-             black 1px -1px 0px, black -1px -1px 0px;
 ```
 
 #### minmax()
