@@ -142,8 +142,14 @@ npm install -g gulp-cli
 sudo npm install --global gulp-cli
 ```
 4. cdコマンドでローカルのHTMLフォルダに移動
-5. "npm install"を実行し、プロジェクトの依存パッケージをダウンロード
-6. "gulp"を実行しファイル監視を開始
+5. 以下を実行し、プロジェクトの依存パッケージをダウンロード
+```
+npm install
+```
+6. 以下を実行しファイル監視を開始
+```
+gulp
+```
 7. "src"フォルダの内容を編集
 8. "dist"フォルダに出力されたファイルをFTPでアップロード
 
