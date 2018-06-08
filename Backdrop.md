@@ -20,3 +20,4 @@ https://coliss.com/articles/build-websites/operation/css/css-property-backdrop-f
 ```
 
 DEMO：https://codepen.io/robinrendle/pen/LmzLEL?editors=1100
+サポートプラウザ：https://caniuse.com/#feat=css-backdrop-filter
