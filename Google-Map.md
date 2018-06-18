@@ -12,7 +12,7 @@ https://nendeb.com/276<br>
 ・無料プランのため、請求先アカウントと紐づけないの必要なし。<br>
 ・現在使用しているAPIキーの制限がされていないため、Google Mapの修正対応が必要かどうかの確認お願いします。<br>
 <br>
-■対応手順<br>
+■対応手順
 1. Google Maps API Google Developersにて、 APIキー取得<br>
 https://developers.google.com/maps/web/<br>
 2. 「認証情報」の設定<br>
