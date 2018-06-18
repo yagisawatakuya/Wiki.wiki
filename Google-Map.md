@@ -18,17 +18,10 @@ https://developers.google.com/maps/web/<br>
 2. 「認証情報」の設定<br>
 APIキーの利用制限 > アプリケーションの制限 > HTTP リファラー （ウェブサイト）<br>
 ※APIキーがわかるとだれでもつかえてしまうので制限<br>
-※複数設定不可のため、テストと本番でAPIキーを変える必要あり<br>
+※複数設定可のため、テストと本番でAPIキーを変える必要あり<br>
 入力例：）<br>
-スキン本番   　   ⇒　https://www.agaskin.net/*<br>
-スキンテスト      ⇒　https://dev.agaskin.net/*<br>
-スキン本番L用    ⇒　https://www.agaskin.info/*<br>
-スキンテストL用 ⇒　https://dev.agaskin.info/*<br>
-<br>
-ナビ本番   　   ⇒　https://www.aganavi.jp/*<br>
-ナビテスト      ⇒　https://dev.aganavi.jp/*<br>
-ナビ本番L用    ⇒　https://www.aganavi.info/*<br>
-ナビテストL用 ⇒　https://dev.aganavi.info/*<br>
+https://www.〇〇〇.jp/*<br>
+
 <br>
 3. ページの修正<br>
 APIキーがテストと本番で異なるのでグローバル関数等を用いる以下参考<br>
