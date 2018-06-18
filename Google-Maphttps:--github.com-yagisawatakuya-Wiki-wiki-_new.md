@@ -21,8 +21,6 @@ APIキーの利用制限 > アプリケーションの制限 > HTTP リファラ
 ※複数設定可のため、テストと本番でAPIキーを変える必要あり<br>
 入力例：）<br>
 https://www.〇〇〇.jp/*<br>
-
-<br>
 3. ページの修正<br>
 APIキーがテストと本番で異なるのでグローバル関数等を用いる以下参考<br>
 AdDisplaySwitch_functions.php　など
