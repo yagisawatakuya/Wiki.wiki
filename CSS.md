@@ -1,153 +1,38 @@
-#### Can I use - CSS 対応状況 -
-https://caniuse.com/
+#### Google Map仕様変更について（2018/06）
 
+##### ■ Google MAP新料金体系変更による注意事項メモ
+・APIキー無しのGoogleマップ表示も6月11日以降はサポートされなくなり、現在、表示されていたとしても、エラー表示になってしまう<br>
+・「Google Cloud Platform」でAPIキーを設定していても請求先アカウントとプロジェクト(APIキー)を紐づけていないと表示されなくなる可能性あり<br>
+・Google Mapの埋め込み機能を利用する場合はAPIキーは不要<br>
+https://nendeb.com/276<br>
 
-#### iPhone や Android のブラウザーは、縦向き (Portrate mode) と横向き (Landscape mode) の文字サイズを自動調整する機能
+##### ■ 対応の有無
+・現在、AGAはGoogleMapAPIキーで設定してある。<br>
+・無料プランのため、請求先アカウントと紐づけない必要なし。<br>
+・現在使用しているAPIキーの制限がされていないため、Google Mapの修正対応が必要かどうかの確認お願いします。<br>
+
+##### ■ 対応手順
+1. Google Maps API Google Developersにて、 APIキー取得<br>
+https://developers.google.com/maps/web/<br>
+2. 「認証情報」の設定<br>
+APIキーの利用制限 > アプリケーションの制限 > HTTP リファラー （ウェブサイト）<br>
+※APIキーがわかるとだれでもつかえてしまうので制限<br>
+※複数設定不可のため、テストと本番でAPIキーを変える必要あり<br>
+
+##### ■ ページ修正
 ```
-body {
-  -webkit-text-size-adjust: 100%;
-}
-```
-
-#### 天地中央
-```
--webkit-transform: translate(-50%,-50%);
-    -ms-transform: translate(-50%,-50%);
-        transform: translate(-50%,-50%);
-
--webkit-transform: translateX(-50%);
-    -ms-transform: translateX(-50%);
-        transform: translateX(-50%);
-
--webkit-transform: translateY(-50%);
-    -ms-transform: translateY(-50%);
-        transform: translateY(-50%);
-```
-
-#### テキスト両端揃え
-```
-text-align: justify;
-text-justify: inter-ideograph;
+<script src="https://maps.googleapis.com/maps/api/js?key=XXXXXXXXXXXXXXXXXXXXXXXXXX&language=ja" type="text/javascript"></script>
 ```
 
-#### cssで「...」つける
-```
-display: -webkit-box;
--webkit-box-orient: vertical;
--webkit-line-clamp: 2;
-```
+※「?sensor=false」は不要になったので削除
 
-#### 複数行あった場合の最後の行に適用（Xはカラムの数、Yはカラムの数+1）
-https://github.com/kyaido/knowledge/issues/14
-```
-li:nth-child(Xn):nth-last-child(-n+Y) ~ li {
-    /* Add style rules */
-}
-```
-#### デザインのアクセントに使えるラインやボーダー
-https://coliss.com/articles/build-websites/operation/css/css-snippets-for-borders.html
-
-#### ボーダーいろいろ
-https://codepen.io/ibrahimjabbari/pen/ozinB
-https://codepen.io/ibrahimjabbari/pen/ozinB
-https://codepen.io/ibrahimjabbari/pen/ozinB
-
-#### レース
-https://kukuruku.co/post/lace-patterns-in-css/
-
-#### ジグザグ
-https://codepen.io/argo49/pen/ztpvb<br>
-https://codepen.io/HollowMan/pen/uwstc<br>
-https://codepen.io/joeyhoer/pen/EraAu
-
-#### 両脇にライン
-https://codepen.io/jackbrewer/pen/yOPege
-https://theorthodoxworks.com/web-design/transparent-both-ends-of-the-border-css/
-
-#### タイトル背景にグラデーション
-https://codepen.io/murphyrandle/pen/bAjBi
-
-#### グラデーションのボーダー
-https://codepen.io/elifitch/pen/dorXeB
-
-#### CSSで三角形
-https://saruwakakun.com/html-css/reference/speech-bubble<br>
-http://uchimiku-web.blog.jp/archives/64403317.html
-
-#### 囲み枠サンプル
-https://saruwakakun.com/html-css/reference/box
-https://codepen.io/SirDaev/pen/dYprKz
-
-#### ボタンサンプル
-https://saruwakakun.com/html-css/reference/buttons
-
-#### リボンサンプル
-https://saruwakakun.com/html-css/reference/ribbon
-
-#### 蛍光ペンサンプル
-http://plustrick.com/css_marker/
-```
-strong {
-  background: linear-gradient(transparent 40%, #FFB96D 40%); 
-  position: relative;
-}
- 
-strong:before {
-    content: "";
-    width: 0;
-    height: 0;
-    border-bottom: 16px solid #FFB96D;
-    border-left: 6px solid transparent;
-    position: absolute;
-    bottom: 0;
-    left: -6px;
-}
- 
-strong:after {
-    content: "";
-    width: 0;
-    height: 0;
-    border-top: 15px solid #FFB96D;
-    border-right: 6px solid transparent;
-    position: absolute;
-    bottom: 0;
-    right: -6px;
-}
-```
-
-#### CSSで最後の行にだけスタイルを適用する公式 <br>
-https://github.com/kyaido/knowledge/issues/14
+##### ■ 管理画面
+Google Developers Console<br>
+https://console.developers.google.com/project<br>
 
 
-#### グラデーションで隠したテキストを「もっと見る」でスライド表示 <br>
-http://metrograph.jp/gradation_paragraph/<br>
-http://metrograph.jp/css_gradation_paragraph/<br>
-http://gimmicklog.main.jp/jquery/823/<br>
+##### ■ 追記
+> [追記]……Googleは、Google Maps Platformの提供開始日を、6月11日から7月16日に延期した。これに伴い、新プランの価格の適用およびStandard PlanユーザーのGoogle Maps Platformへの移行も、7月16日になる。
 
-#### IE用ハック
-```
-:root .shorei_mov ul {
-  margin-top: 30px\0/; /* IE9 */
-}
-@media all and (-ms-high-contrast: none){
-  .shorei_mov ul {
-    margin-top: 30px; /* IE10 */
-  }
-}
-_:-ms-lang(x), _::-webkit-meter-bar,.shorei_mov ul {
-     margin-top: 30px; /* Edge */
-}
-```
+https://internet.watch.impress.co.jp/docs/special/1124760.html
 
-#### minmax()
-Media Queries無しでレスポンシブ<br>
-https://coliss.com/articles/build-websites/operation/css/how-to-use-minmax.html<br>
-https://bitsofco.de/how-the-minmax-function-works/
-
-
-#### calc()
-```
-width: calc(33.333% - 20px);
-```
-http://unitopi.com/css3-calc/
-https://codepen.io/dashboard/
