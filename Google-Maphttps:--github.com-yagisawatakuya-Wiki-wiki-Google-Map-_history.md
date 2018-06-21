@@ -1,5 +1,3 @@
-@takayama 
-
 #### Google Map仕様変更について（2018/06）
 
 ■ Google MAP新料金体系変更による注意事項メモ<br>
