@@ -1,5 +1,3 @@
-@takayama 
-
 #### Google Map仕様変更について（2018/06）
 
 ■ Google MAP新料金体系変更による注意事項メモ<br>
@@ -22,6 +20,12 @@ APIキーの利用制限 > アプリケーションの制限 > HTTP リファラ
 ※複数設定不可のため、テストと本番でAPIキーを変える必要あり<br>
 <br>
 3. ページの修正<br>
+```
+body {
+  -webkit-text-size-adjust: 100%;
+}
+<script src="https://maps.googleapis.com/maps/api/js?key=XXXXXXXXXXXXXXXXXXXXXXXXXX&language=ja" type="text/javascript"></script>
+```
 ```
 <script src="https://maps.googleapis.com/maps/api/js?key=XXXXXXXXXXXXXXXXXXXXXXXXXX&language=ja" type="text/javascript"></script>
 ```
