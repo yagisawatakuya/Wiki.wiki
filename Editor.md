@@ -1,3 +1,20 @@
+## Visual Studio Code
+
+##ショートカットキー
+```
+Ctrl + R //ファイル・フォルダを開く
+Ctrl + P //すべてのコマンドを開く
+Ctrl + @  //ターミナルを開く
+Ctrl + Shift + C //コマンドプロンプトを開く
+Ctrl + Shift + P //コマンドパレットを開く
+```
+
+##改行削除
+```
+「Ctrl + F」で検索。「正規表現を使用する」を選択。「\n」で検索。
+```
+
+
 ## Dreamweaver
 
 ##ショートカットキー
@@ -14,16 +31,6 @@ Ctrl+T		// テキストをタグで囲う
 heder.header>nav>ul>li*5>a[href=#].test{サンプル$}
 ```
 
-## Visual Studio Code
-
-##ショートカットキー
-```
-Ctrl + R //ファイル・フォルダを開く
-Ctrl + P //すべてのコマンドを開く
-Ctrl + @  //ターミナルを開く
-Ctrl + Shift + C //コマンドプロンプトを開く
-Ctrl + Shift + P //コマンドパレットを開く
-```
 
 
 ## ATOM
