@@ -33,6 +33,29 @@ https://www.sassmeister.com/
 ```
 https://html5experts.jp/kosei27/3297/
 
+### グリッドレイアウト自動計算
+```
+$base_width: 980;  //最大幅
+$column: 3;        //デフォルトのカラム数
+
+// column width | px
+@function column_px($value:$column) {
+  @return round($base_width / $value) + px;
+}
+
+// column width | %
+@function column_pct($value:$column) {
+  @return percentage(1 / $value);
+}
+
+// px ⇒ %　変換
+@function output_pct($value:$base_width) {
+  @return ($value / $base_width * 100%);
+}
+```
+
+http://book.scss.jp/code/c4/05.html
+
 ### フォントサイズ自動計算
 ■ %
 ```
@@ -70,7 +93,7 @@ https://html5experts.jp/kosei27/3297/
 
 @include fs_vw(12); //出力
 ````
-http://book.scss.jp/code/c4/05.html
+https://qiita.com/katsunory/items/3bede89cee8e2ded8426
 
 ### 便利な関数
 ■ percentage（単位の無い数値を%形式に変換します。）
