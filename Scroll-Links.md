@@ -1,15 +1,15 @@
 ### ページ内リンク
 ```
-    $(function() {
-        $('a[href^=#]').click(function() {
-            var target = $(this.hash);
-            if (!target.length) return ;
-            var targetY = target.offset().top + 10;
-            $('html,body').animate({scrollTop: targetY}, 800, 'swing');
-            window.history.pushState(null, null, this.hash);
-            return false;
-        });
+$(function() {
+    $('a[href^=#]').click(function() {
+        var target = $(this.hash);
+        if (!target.length) return ;
+        var targetY = target.offset().top + 10;
+        $('html,body').animate({scrollTop: targetY}, 800, 'swing');
+        window.history.pushState(null, null, this.hash);
+        return false;
     });
+});
 ```
 
 ### ページ内リンク（固定ヘッター対応）
