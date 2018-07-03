@@ -1,8 +1,8 @@
 
 
 #### iPhone や Android のブラウザーは、縦向き (Portrate mode) と横向き (Landscape mode) の文字サイズを自動調整する機能
-自動調整オフ
 ```
+// 自動調整オフ
 body {
   -webkit-text-size-adjust: 100%;
 }
