@@ -71,3 +71,12 @@ animation-delay: 1s;
 
 ##### 水の波紋っぽいエフェクト
 http://kachibito.net/css/css-ripple-effect
+
+
+##### nimation終了時の処理
+```
+$('.js-anime--scene1').on('animationend webkitAnimationEnd', function() {
+    // animation終了時の処理
+    $(this).addClass('hidden');
+});
+```
