@@ -14,6 +14,12 @@ Ctrl + Shift + P //コマンドパレットを開く
 「Ctrl + F」で検索。「正規表現を使用する」を選択。「\n」で検索。
 ```
 
+##文字コードを自動判別
+```
+ファイル > 基本設定 > 設定
+"files.autoGuessEncoding": true
+```
+
 
 ## Dreamweaver
 
