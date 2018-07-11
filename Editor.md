@@ -19,6 +19,7 @@ Ctrl + Shift + P //コマンドパレットを開く
 ファイル > 基本設定 > 設定
 "files.autoGuessEncoding": true
 ```
+https://qiita.com/ustakr/items/acad8dc12c166c2ad5e9
 
 
 ## Dreamweaver
