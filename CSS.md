@@ -1,7 +1,8 @@
 #### Can I use - CSS 対応状況 -
 
-https://caniuse.com/<br>
-iPhone や Android のブラウザーは、縦向き (Portrate mode) と横向き (Landscape mode) の文字サイズを自動調整する機能
+https://caniuse.com/
+
+#### iPhone や Android のブラウザーは、縦向き (Portrate mode) と横向き (Landscape mode) の文字サイズを自動調整する機能
 ```
 body {
   -webkit-text-size-adjust: 100%;
