@@ -24,3 +24,7 @@ https://saruwakakun.com/font-family
 
 ### アイキャッチ画像サイズチェッカー
 https://saruwakakun.com/it/seo/eyecatch
+
+
+### スマホでも、パソコンでも、履歴書がすぐ書ける
+https://rirekisho.yagish.jp/
