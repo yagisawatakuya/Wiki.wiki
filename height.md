@@ -5,7 +5,7 @@ $("#box").innderWidth();
 $("#box").outerWidth();
 $("#box").outerWidth(true);
 ```
-http://uxmilk.jp/40801<br><br>
+http://uxmilk.jp/40801<br>
 
 ##### for文を使用した要素高さ差分追加
 ```
