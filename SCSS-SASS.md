@@ -165,6 +165,13 @@ $setPrefix: -webkit-, -moz-, -o-, null;
 ```
 http://book.scss.jp/code/c5/04.html
 
+### 計算例
+```
+top: 105 / 515 * 100%;
+right: auto;
+left: -(0 / 375 * 100%);
+```
+
 ### デバッグ
 @debugで結果を確認する
 ```
