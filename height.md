@@ -22,3 +22,8 @@ $(window).on('load resize', function(){
     }
 });
 ```
+for()、.each()の参考<br>
+http://www.task-notes.com/entry/20140725/1406216933<br>
+<br>
+読み込み時とリサイズ時を同時に処理する<br>
+https://qiita.com/drapon/items/328b1ed23490061e6fdb<br>
