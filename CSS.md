@@ -144,3 +144,10 @@ https://bitsofco.de/how-the-minmax-function-works/
 width: calc(33.333% - 20px);
 ```
 http://unitopi.com/css3-calc/ https://codepen.io/dashboard/
+
+#### 文字詰め
+自動カーニング
+```
+font-feature-settings: "palt";
+```
+https://ics.media/entry/14087
