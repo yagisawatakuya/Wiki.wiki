@@ -18,6 +18,7 @@
   * [[Scroll Links]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/scroll_links/_edit)
   * [[Slide]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/slide/_edit)
   * [[Accordion]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/accordion/_edit)
+  * [[Tab switching]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/tab_switching/_edit)
   * [[Scroll Event]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/scroll_event/_edit)
   * [[Tooltip]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/tooltip/_edit)
   * [[height]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/height/_edit)
