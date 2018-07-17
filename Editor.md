@@ -21,7 +21,7 @@ Ctrl + Shift + P //コマンドパレットを開く
 ```
 https://qiita.com/ustakr/items/acad8dc12c166c2ad5e9
 
-##設定をクラウドで管理・同期
+##設定をクラウドで管理・同期<br>
 https://hirata.blog/201807_vs-code-introduction/
 
 
