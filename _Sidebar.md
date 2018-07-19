@@ -20,7 +20,7 @@
   * [[Accordion]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/accordion/_edit)
   * [[Tab switching]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/tab_switching/_edit)
   * [[Scroll Event]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/scroll_event/_edit)
-  * [[Table]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/table/_edit)
+  * [[Table JS]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/table_js/_edit)
   * [[Tooltip]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/tooltip/_edit)
   * [[height]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/height/_edit)
   * [[Drop]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/drop/_edit)
