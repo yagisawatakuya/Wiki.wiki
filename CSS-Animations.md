@@ -83,6 +83,3 @@ $('.js-anime--scene1').on('animationend webkitAnimationEnd', function() {
 
 ##### フローティングラベル
 https://coliss.com/articles/build-websites/operation/css/elastic-input-animation.html
-<div class="codepenBox">
-<div class="cp_embed_wrapper"><iframe id="cp_embed_JBGWBa" src="//codepen.io/andreasstorm/embed/preview/JBGWBa?height=313&amp;theme-id=light&amp;slug-hash=JBGWBa&amp;default-tab=result&amp;user=andreasstorm&amp;embed-version=2&amp;pen-title=Elastic%20Input%20%5BGoogle%20Chrome%5D&amp;preview=true" scrolling="no" frameborder="0" height="313" allowtransparency="true" allowfullscreen="true" allowpaymentrequest="true" name="CodePen Embed" title="Elastic Input [Google Chrome]" class="cp_embed_iframe " style="width: 100%; overflow: hidden;"></iframe></div>
-</div>
