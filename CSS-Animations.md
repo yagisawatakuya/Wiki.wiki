@@ -83,3 +83,6 @@ $('.js-anime--scene1').on('animationend webkitAnimationEnd', function() {
 
 ##### フローティングラベル
 https://coliss.com/articles/build-websites/operation/css/elastic-input-animation.html
+
+##### スクロールイベント
+https://coliss.com/articles/build-websites/operation/javascript/js-add-css-animation-delighters.html
