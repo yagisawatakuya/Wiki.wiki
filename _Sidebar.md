@@ -34,6 +34,7 @@
   * [[WordPress Popular Posts]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/WordPress-Popular-Posts/_edit)
   * [[Yet Another Related Posts Plugin]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/Yet-Another-Related-Posts-Plugin/_edit)
 * [[AnimateCC]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/animatecc/_edit)
+* [[Design Stock]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/design_stock/_edit)
 * [[Command prompt]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/git/_edit)
 * [[Git]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/gulp/_edit)
 * [[gulp]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/gulp/_edit)
