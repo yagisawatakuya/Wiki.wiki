@@ -22,6 +22,7 @@
   * [[Scroll Event]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/scroll_event/_edit)
   * [[Table JS]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/table_js/_edit)
   * [[Tooltip]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/tooltip/_edit)
+  * [[Tour guide]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/tour_guide/_edit)
   * [[height]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/height/_edit)
   * [[Drop]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/drop/_edit)
   * [[nanoJS]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/nanojs/_edit)
