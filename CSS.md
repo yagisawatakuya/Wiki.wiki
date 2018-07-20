@@ -1,5 +1,7 @@
-#### Can I use - CSS 対応状況 -
+#### 段組みのCSS - 基本 -
+https://lopan.jp/layout2/
 
+#### Can I use - CSS 対応状況 -
 https://caniuse.com/
 
 #### iPhone や Android のブラウザーは、縦向き (Portrate mode) と横向き (Landscape mode) の文字サイズを自動調整する機能
