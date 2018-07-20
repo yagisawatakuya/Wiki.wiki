@@ -176,3 +176,11 @@ https://www.nxworld.net/wordpress/wp-automatic-background-updates.html<br>
 自動更新の有無確認<br>
 Background Update Tester<br>
 https://ja.wordpress.org/plugins/background-update-tester/
+
+
+wp_enqueue_style()を使った外部ファイルの管理<br>
+```
+wp_enqueue_style( 'theme-style', get_stylesheet_uri(), false, date('YmdHis', filemtime(get_template_directory() . '/style.css')) );
+```
+http://www.02320.net/tech/clear-cache-css-add-date/<br>
+http://dim5.net/wordpress/stylesheet-js-browser-cache.html<br>
