@@ -4,61 +4,61 @@ https://wpdocs.osdn.jp/%E9%96%A2%E6%95%B0%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3
 ```
 function rssoutput() {
 
-// RSS取得
-$rss = fetch_feed(
-  array(
-    'http://www.shopro.co.jp/tv/duelmasters_cross/index.rdf',
-    'https://dm.takaratomy.co.jp/duelmasters.rdf'
-  )
-);
+  // RSS取得
+  $rss = fetch_feed(
+    array(
+      'http://www.shopro.co.jp/tv/duelmasters_cross/index.rdf',
+      'https://dm.takaratomy.co.jp/duelmasters.rdf'
+    )
+  );
 
-$maxitems = 0;
-$newsArray = array();
+  $maxitems = 0;
+  $newsArray = array();
 
-if (!is_wp_error($rss)) : // ちゃんとフィードが生成されているかのチェック
+  if (!is_wp_error($rss)) : // ちゃんとフィードが生成されているかのチェック
 
-  // 表示件数指定
-  $maxitems = $rss->get_item_quantity(100);
-  
-  // 0件から始めて指定した件数までの配列を生成
-  $rss_items = $rss->get_items( 0, $maxitems );
+    // 表示件数指定
+    $maxitems = $rss->get_item_quantity(100);
+    
+    // 0件から始めて指定した件数までの配列を生成
+    $rss_items = $rss->get_items( 0, $maxitems );
 
-  // 配列にデータを格納
-  foreach ($rss_items as $i):
-    $date = $i->get_date('Y/m/d');
-    $link = esc_url($i->get_permalink());
-    $title = esc_html($i->get_title());
-    $newsArray[] = array($date, $link, $title);
-  endforeach;
-endif;
+    // 配列にデータを格納
+    foreach ($rss_items as $i):
+      $date = $i->get_date('Y/m/d');
+      $link = esc_url($i->get_permalink());
+      $title = esc_html($i->get_title());
+      $newsArray[] = array($date, $link, $title);
+    endforeach;
+  endif;
 
-//　ソート
-usort($newsArray, function ($a, $b) {
-  return $a[0] < $b[0];
-});
+  //　ソート
+  usort($newsArray, function ($a, $b) {
+    return $a[0] < $b[0];
+  });
 
-// 記事出力
-if ( $maxitems == 0 ) :
-  echo 'ERROR';
-else :
-  echo '<ul class="list">';
-  foreach ($newsArray as $k => $i) :
-    $d = $i[0];
-    if ($d != $date) :
-      $date = $d;
-      echo '<div class="date">'.$date.'</div>';
-    endif;
-    echo '
-      <li>
-        <span class="t2">t2</span>
-        <span class="text">
-          <a href="'.$i[1].'">'.$i[2].'</a>
-        </span>
-      </li>
-    ';
-  endforeach;
-  echo '</ul>';
-endif;
+  // 記事出力
+  if ( $maxitems == 0 ) :
+    echo 'ERROR';
+  else :
+    echo '<ul class="list">';
+    foreach ($newsArray as $k => $i) :
+      $d = $i[0];
+      if ($d != $date) :
+        $date = $d;
+        echo '<div class="date">'.$date.'</div>';
+      endif;
+      echo '
+        <li>
+          <span class="t2">t2</span>
+          <span class="text">
+            <a href="'.$i[1].'">'.$i[2].'</a>
+          </span>
+        </li>
+      ';
+    endforeach;
+    echo '</ul>';
+  endif;
 
 }
 ```
