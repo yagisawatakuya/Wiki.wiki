@@ -7,8 +7,8 @@ function rssoutput() {
   // RSS取得
   $rss = fetch_feed(
     array(
-      'http://www.shopro.co.jp/tv/duelmasters_cross/index.rdf',
-      'https://dm.takaratomy.co.jp/duelmasters.rdf'
+      '★★★',
+      '★★★'
     )
   );
 
