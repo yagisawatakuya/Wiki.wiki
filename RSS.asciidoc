@@ -1,6 +1,89 @@
 ### 関数リファレンス/fetch feed
 https://wpdocs.osdn.jp/%E9%96%A2%E6%95%B0%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9/fetch_feed
 <details>
+
+```
+// plugin - 読み込み
+var autoprefixer = require('autoprefixer');
+var browserSync = require('browser-sync');
+var gulp = require('gulp');
+var cache = require('gulp-cached');
+var plumber = require('gulp-plumber');
+var postcss = require('gulp-postcss');
+var rename = require( 'gulp-rename');
+var sass = require('gulp-sass');
+
+
+gulp.task('default', ['watch', 'scss', 'server']);
+
+// watch - 監視
+gulp.task('watch', () => {
+  gulp.watch(`./src/**/scss/**/*.scss`, ['scss']);
+  gulp.watch(`./src/**/*`, ['server-reload']);
+});
+
+// scss - sassファイルコンパイル
+gulp.task("scss", () => {
+
+  //ファイルの参照先を指定
+  gulp.src('./src/**/scss/**/*.scss', {base: './src/'})// base - 階層構造を維持したまま出力
+
+    // エラー時にwatchを止めない
+    .pipe(plumber())
+
+    // 更新のあったファイルのみを実行
+    .pipe(cache('sass'))
+
+    // アプトプットスタイルにコンパイル
+    .pipe(sass({
+      outputStyle: 'expanded'
+    }))
+
+    // ベンダープリフィックス自動追加
+    .pipe(postcss([
+      autoprefixer({
+        browsers: [
+          'ie >= 11',
+          'last 2 Edge versions',
+          'last 2 Chrome versions',
+          'last 2 Firefox versions',
+          'last 2 Safari versions',
+          'iOS >= 9.3',
+          'Android >= 4.2'
+        ]
+      })
+    ]))
+
+    // css ⇔ Scss　リネーム
+    .pipe(rename((path) => {
+      path.dirname = path.dirname.replace('scss', 'css');
+    }))
+
+    //処理を行ったファイルの保存先を指定
+    .pipe(gulp.dest('./src/'));
+
+});
+
+// browserSync - 対象ディレクトリとインデックスファイルの指定
+gulp.task('server', () => {
+  browserSync({
+    server: {
+      baseDir: './src/',
+      index: 'index.html'
+    }
+  });
+});
+
+// ブラウザのリロードを自動化
+gulp.task('server-reload', () => {
+  browserSync.reload();
+});
+
+```
+
+</details>
+
+<details>
 詳細
 </details>
 ```
