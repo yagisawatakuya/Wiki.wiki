@@ -62,7 +62,7 @@ function rssoutput() {
 
 }
 ```
-</details>
+<details>
 
 
 ### 複数サイトのRSSを読みこみ
