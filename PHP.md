@@ -1,3 +1,9 @@
+## 変数の情報を表示 | var_dump
+```
+var_dump(情報を出力する変数)
+```
+
+
 ## Cookie と セッションの違い
 #### Cookie（$_COOKIE）
 ・Cookieが削除されるまで保存する<br>
