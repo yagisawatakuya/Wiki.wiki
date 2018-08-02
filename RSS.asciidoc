@@ -1,6 +1,6 @@
 ### 関数リファレンス/fetch feed
 https://wpdocs.osdn.jp/%E9%96%A2%E6%95%B0%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9/fetch_feed
-
+<details>
 ```
 function rssoutput() {
 
@@ -62,3 +62,8 @@ function rssoutput() {
 
 }
 ```
+</details>
+
+
+### 複数サイトのRSSを読みこみ
+https://gist.github.com/cherenkov/2663757
