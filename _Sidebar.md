@@ -27,6 +27,7 @@
   * [[Drop]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/drop/_edit)
   * [[nanoJS]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/nanojs/_edit)
 * [[PHP]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/PHP/_edit)
+  * [[RSS]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/rss/_edit)
 * [[WordPress]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/WordPress/_edit)
   * [[WooCommerce]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/woocommerce/_edit)
   * [[Custom Post]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/Custom-Post/_edit)
