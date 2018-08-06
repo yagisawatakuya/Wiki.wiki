@@ -22,6 +22,12 @@ Ctrl + Shift + P //コマンドパレットを開く
 https://qiita.com/ustakr/items/acad8dc12c166c2ad5e9
 
 ##設定をクラウドで管理・同期<br>
+★ はユーザ名<br>
+C:\Users\★★★\AppData\Roaming\Code\User<br>
+settings.json<br>
+https://qiita.com/canpok1/items/a7c4c96e3c1c2a1cc532<br>
+<br>
+##その他<br>
 https://hirata.blog/201807_vs-code-introduction/
 
 
