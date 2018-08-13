@@ -27,6 +27,9 @@ C:\Users\★★★\AppData\Roaming\Code\User<br>
 settings.json<br>
 https://qiita.com/canpok1/items/a7c4c96e3c1c2a1cc532<br>
 <br>
+##拡張機能<br>
+かっこの対応プラグイン：Bracket Pair Colorizer<br>
+https://marketplace.visualstudio.com/items?itemName=CoenraadS.bracket-pair-colorizer<br>
 ##その他<br>
 https://hirata.blog/201807_vs-code-introduction/
 
