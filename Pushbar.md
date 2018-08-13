@@ -2,7 +2,6 @@
 Download：https://oncebot.github.io/pushbar.js/<br>
 DEMO：https://oncebot.github.io/pushbar.js/<br>
 参考:https://coliss.com/articles/build-websites/operation/javascript/sliding-drawers-pushbar.html<br>
-<br>
 ###### HTML
 ```
 <!DOCTYPE html>
