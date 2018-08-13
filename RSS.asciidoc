@@ -197,3 +197,50 @@ https://gist.github.com/cherenkov/2663757
 	echo '</ul></div>';
 ?>
 ```
+
+### simplexml_load_file
+http://tomoyuki-otaka.hatenablog.com/entry/2014/02/18/001855
+
+```
+function fetchDuelMastersNewsTop() {
+
+$RSSpath = "★★★";
+$XML = simplexml_load_file ( $RSSpath );
+$newsArray = array();
+
+foreach ( $XML->item as $val ) {
+	$dc = $val->children('http://purl.org/dc/elements/1.1/');
+	$date   = date('Y.m.d', strtotime($dc->date));
+	$date01 = date('Y.m.d', strtotime($dc->date));
+	$link = $val->link;
+	$title = $val->title;
+	$newsArray[] = array($date, $link, $title);
+}
+
+$maxList = 3;
+$listNum = 0;
+foreach ($newsArray as $k => $i) {
+
+	$d = $i[0];
+	if ($d != $date) {
+		$date = $d;
+		if ($listNum == 0) {
+			$listNum++;
+		} else {
+			$listNum++;
+			$listNum - 1;
+		}
+	}
+
+	if (!($listNum > $maxList)) {
+		if ($d != $date01) {
+			$date01 = $d;
+			echo "<div class=\"date\">$date</div>";
+		}
+		echo "<ul class=\"updates-list\"><li><span class=\"anime\">anime</span><a href=\"$i[1]\">$i[2]</a></li></ul>";
+	} else {
+		break;
+	}
+}
+}
+```
