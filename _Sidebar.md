@@ -25,6 +25,7 @@
   * [[Tour guide]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/tour_guide/_edit)
   * [[height]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/height/_edit)
   * [[Drop]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/drop/_edit)
+  * [[Pushbar]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/pushbar/_edit)
   * [[nanoJS]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/nanojs/_edit)
 * [[PHP]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/PHP/_edit)
   * [[RSS]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/rss/_edit)
