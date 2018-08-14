@@ -36,7 +36,8 @@ cd /d %~dp0
 cmd /k gulp
 ```
 
-
+## キーボード配列を簡単に変更する方法
+http://hachinikki.hatenablog.com/entry/changekey-use
 
 ## その他メモ
 チャットワークのChromeアプリがありましたので共有します。<br />
