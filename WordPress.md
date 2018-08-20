@@ -184,3 +184,13 @@ wp_enqueue_style( 'theme-style', get_stylesheet_uri(), false, date('YmdHis', fil
 ```
 http://www.02320.net/tech/clear-cache-css-add-date/<br>
 http://dim5.net/wordpress/stylesheet-js-browser-cache.html<br>
+
+get_permalinkで取得したURLを相対パスに変換<br>
+```
+function page_relative_path () {
+        $home_url 	= get_home_url();
+        $permalink 	= get_permalink($value);
+        $page_url 	= str_replace( $home_url, "/lab", $permalink);
+        return $page_url;
+}
+```
