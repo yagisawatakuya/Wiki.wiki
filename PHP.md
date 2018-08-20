@@ -113,7 +113,7 @@ echo mb_substr('文字列', 0, 100, 'UTF-8'), '…';
 echo strip_tags($text, '<p><a>');
 ```
 
-### グローバル関数
+### グローバル関数 ユーザー定義関数
 
 ```
 function branch($branch) {
