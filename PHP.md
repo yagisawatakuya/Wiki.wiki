@@ -142,3 +142,9 @@ foreach ($infos as $info) {
   $i++;
 }
 ```
+
+### 表示しているページの完全なURLを表示
+```
+print((empty($_SERVER["HTTPS"]) ? "http://" : "https://") . $_SERVER["HTTP_HOST"] . $_SERVER["REQUEST_URI"]);
+```
+https://uxmilk.jp/14769
