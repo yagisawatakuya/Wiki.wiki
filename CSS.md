@@ -144,6 +144,7 @@ https://bitsofco.de/how-the-minmax-function-works/
 #### calc()
 ```
 width: calc(33.333% - 20px);
+width: calc(子要素 / 親要素 * 100%);
 ```
 http://unitopi.com/css3-calc/ https://codepen.io/dashboard/
 
