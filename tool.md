@@ -28,3 +28,6 @@ https://saruwakakun.com/it/seo/eyecatch
 
 ### スマホでも、パソコンでも、履歴書がすぐ書ける
 https://rirekisho.yagish.jp/
+
+### プラウザ上で実機がみれるやつ
+https://www.browserling.com/
