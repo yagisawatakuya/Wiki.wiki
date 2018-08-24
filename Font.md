@@ -1,3 +1,38 @@
+#### font-size
+■ rem
+```
+html {
+    font-size: 62.5%; //1em=10px
+}
+p {
+    font-size: 12px;
+    font-size: 1.2rem;
+}
+```
+
+■ vw
+```
+html {
+    // 320pxの横幅を基準にfont-sizeを指定する場合
+    font-size: calc(100vw / 32);
+}
+@media screen and (min-width: 769px) {
+    html {
+        font-size: 62.5%;
+    }
+}
+
+p {
+    font-size: 1.6rem;
+}
+
+```
+例：）vwの計算式<br>
+14 / 320 * 100 = 4.375vw<br>
+（表示させたいフォントサイズ / 画面の横幅 * 100 = vw）<br>
+
+
+
 #### font-family
 ```
 // 游ゴシック体
