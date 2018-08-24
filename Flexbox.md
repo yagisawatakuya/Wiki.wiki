@@ -55,7 +55,7 @@ align-content: space-between;   //最初と最後の子要素を上下の端に�
 align-content: space-around;    //上下端にある子要素も含め、均等に間隔をあけて配置
 ```
 
-#### IE9でFlexboxが使えるjs
+#### ■ IE9でFlexboxが使えるjs
 
 ```
 <script src="https://code.jquery.com/jquery-3.2.1.min.js"></script>
@@ -71,7 +71,7 @@ align-content: space-around;    //上下端にある子要素も含め、均等�
 https://github.com/jonathantneal/flexibility<br>
 
 
-#### Flexbox で全体を中央に配置しつつ最後の行を左揃えにする
+#### ■ Flexbox で全体を中央に配置しつつ最後の行を左揃えにする
 参考：https://qiita.com/QUANON/items/e14949abab3711ca8646#%E8%A7%A3%E6%B1%BA%E7%AD%96<br>
 CODEPEN：https://codepen.io/ccLab/pen/rZOpNo
 ```
