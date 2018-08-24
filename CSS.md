@@ -1,3 +1,7 @@
+#### 基本可変CSS
+CODEPEN<br>
+https://codepen.io/ccLab/pen/RYWQeq
+
 #### 段組みのCSS - 基本 -
 https://lopan.jp/layout2/
 
