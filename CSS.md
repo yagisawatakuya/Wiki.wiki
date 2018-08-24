@@ -40,9 +40,8 @@ display: -webkit-box;
 ```
 
 #### 複数行あった場合の最後の行に適用（Xはカラムの数、Yはカラムの数+1）
-```
 https://github.com/kyaido/knowledge/issues/14
-
+```
 li:nth-child(Xn):nth-last-child(-n+Y) ~ li {
     /* Add style rules */
 }
@@ -154,3 +153,23 @@ http://unitopi.com/css3-calc/ https://codepen.io/dashboard/
 font-feature-settings: "palt";
 ```
 https://ics.media/entry/14087
+
+#### Android4.4以上で実装可能CSS
+https://qiita.com/m-shinozaki/items/85645f72655e142d05eb<br>
+
+■ CSS background-position edge offsets
+```
+background-position: right 5px bottom 5px; 
+```
+
+■ CSS Filter Effects
+```
+/* グレースケール50% + ブラー5px */
+filter:grayscale(0.5) blur(5px);
+```
+
+■ calc() as CSS unit value
+```
+// 横100%のコンテンツだけど左右20pxずつ短くしたい時
+width : calc(100% - 40px);
+```
