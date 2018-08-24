@@ -27,8 +27,8 @@ body {
 ```
 
 #### Noto Sans JP
-※ローカルの"Noto Sans JP"は使わない
-※ウェブフォントの"Noto Sans Japanese"をローカルにインストールすると、フォント名は"Noto Sans JP"となってしまう。
+※ローカルの"Noto Sans JP"は使わない<br>
+※ウェブフォントの"Noto Sans Japanese"をローカルにインストールすると、フォント名は"Noto Sans JP"となってしまう。<br>
 https://qiita.com/sutara79/items/7f0c6365e5935311b1f8#%E3%83%AD%E3%83%BC%E3%82%AB%E3%83%AB%E3%81%AEnoto-sans-jp%E3%81%AF%E4%BD%BF%E3%82%8F%E3%81%AA%E3%81%84
 
 ```
