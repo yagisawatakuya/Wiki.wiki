@@ -1,4 +1,4 @@
-font-family
+#### font-family
 ```
 // 游ゴシック体
 font-family: "游ゴシック体", "Yu Gothic", YuGothic, 'Hiragino Kaku Gothic Pro', 'ヒラギノ角ゴ Pro W3', Meiryo, メイリオ, sans-serif;
@@ -7,7 +7,7 @@ font-family: "游ゴシック体", "Yu Gothic", YuGothic, 'Hiragino Kaku Gothic 
 font-family:"游明朝", YuMincho, "ヒラギノ明朝 ProN W3", "Hiragino Mincho ProN", "HG明朝E", "ＭＳ Ｐ明朝", "ＭＳ 明朝", serif;
 ```
 
-### @font-face
+#### @font-face
 テキストを表示するための独自フォントを指定
 ```
 @font-face {
@@ -26,31 +26,35 @@ body {
 }
 ```
 
-#### ##Google Fonts「Noto Serif CJK JP」設置方法
+#### Noto Sans JP
+※ローカルの"Noto Sans JP"は使わない
+※ウェブフォントの"Noto Sans Japanese"をローカルにインストールすると、フォント名は"Noto Sans JP"となってしまう。
+https://qiita.com/sutara79/items/7f0c6365e5935311b1f8#%E3%83%AD%E3%83%BC%E3%82%AB%E3%83%AB%E3%81%AEnoto-sans-jp%E3%81%AF%E4%BD%BF%E3%82%8F%E3%81%AA%E3%81%84
 
 ```
 @font-face {
-  font-family: 'Noto Serif JP';
-  font-style: normal;
-  font-weight: 400;
-  src: local("NotoSerifCJKjp-Regular.otf"),
-       local("NotoSerifJP-Regular.otf"),
-       url('../fonts/NotoSerifJP-Regular.woff2') format('woff2'),
-       url('../fonts/NotoSerifJP-Regular.woff') format('woff');
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'Noto Serif JP';
-  font-style: normal;
-  font-weight: 700;
-  src: local("NotoSerifCJKjp-Bold.otf"),
-       local("NotoSerifJP-Bold.otf"),
-       url('../fonts/NotoSerifJP-Bold.woff2') format('woff2'),
-       url('../fonts/NotoSerifJP-Bold.woff') format('woff');
-  font-display: swap;
+        font-family: 'Noto Sans JP';
+        font-style: normal;
+        font-weight: 400;
+        font-display: swap;
+        src: local("Noto Sans CJK JP"),
+                url(//fonts.gstatic.com/ea/notosansjp/v5/NotoSansJP-Regular.woff2) format('woff2'),
+                url(//fonts.gstatic.com/ea/notosansjp/v5/NotoSansJP-Regular.woff) format('woff'),
+                url(//fonts.gstatic.com/ea/notosansjp/v5/NotoSansJP-Regular.otf) format('opentype');
 }
 ```
+
+#### 日本語フォント字詰め
+```
+font-feature-settings : "palt";
+```
+
+<br>
+<br>
+<br>
+<br>
+<br>
+BK memo<br>
 実例<br>
 http://text.baldanders.info/remark/2017/12/installing-noto-serif-jp-in-www_baldanders_info/<br>
 http://www.baldanders.info/<br>
