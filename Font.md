@@ -30,6 +30,7 @@ p {
 例：）vwの計算式<br>
 14 / 320 * 100 = 4.375vw<br>
 （表示させたいフォントサイズ / 画面の横幅 * 100 = vw）<br>
+参考：https://qiita.com/katsunory/items/3bede89cee8e2ded8426#font-size-vw%E3%81%A8%E3%81%84%E3%81%86%E8%A7%A3%E6%B1%BA%E6%96%B9%E6%B3%95
 
 
 
