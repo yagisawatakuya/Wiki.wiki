@@ -30,14 +30,13 @@ body {
 ※ローカルの"Noto Sans JP"は使わない<br>
 ※ウェブフォントの"Noto Sans Japanese"をローカルにインストールすると、フォント名は"Noto Sans JP"となってしまう。<br>
 https://qiita.com/sutara79/items/7f0c6365e5935311b1f8#%E3%83%AD%E3%83%BC%E3%82%AB%E3%83%AB%E3%81%AEnoto-sans-jp%E3%81%AF%E4%BD%BF%E3%82%8F%E3%81%AA%E3%81%84
-
 ```
 @font-face {
         font-family: 'Noto Sans JP';
         font-style: normal;
         font-weight: 400;
         font-display: swap;
-        src: local("Noto Sans CJK JP"),
+        src: local("Noto Sans CJK JP Regular"),
                 url(//fonts.gstatic.com/ea/notosansjp/v5/NotoSansJP-Regular.woff2) format('woff2'),
                 url(//fonts.gstatic.com/ea/notosansjp/v5/NotoSansJP-Regular.woff) format('woff'),
                 url(//fonts.gstatic.com/ea/notosansjp/v5/NotoSansJP-Regular.otf) format('opentype');
@@ -49,6 +48,11 @@ https://qiita.com/sutara79/items/7f0c6365e5935311b1f8#%E3%83%AD%E3%83%BC%E3%82%A
 font-feature-settings : "palt";
 ```
 
+<br>
+<br>
+<br>
+<br>
+<br>
 <br>
 <br>
 <br>
