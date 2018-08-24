@@ -41,3 +41,8 @@ align-items: center;
 <![endif]-->
 ```
 https://github.com/jonathantneal/flexibility<br>
+
+
+### Flexbox で全体を中央に配置しつつ最後の行を左揃えにする
+参考：https://qiita.com/QUANON/items/e14949abab3711ca8646#%E8%A7%A3%E6%B1%BA%E7%AD%96<br>
+CODEPEN：https://codepen.io/ccLab/pen/rZOpNo
