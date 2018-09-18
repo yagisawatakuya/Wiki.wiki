@@ -19,6 +19,10 @@ Ctrl + Shift + O
 定型文が入力できるようになるアドオン<br>
 http://www.koikikukan.com/archives/2012/09/06-012345.php
 
+## WPS Office
+ツールバー常に表示<br>
+http://fanblogs.jp/kswriter/archive/34/0
+
 
 ## 「別のプログラムが～」が表示されたときにどのプログラムがつかんでいるのか確認する方法
 ```
