@@ -36,6 +36,7 @@
   * [[Advanced Custom Fields]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/Advanced-Custom-Fields/_edit)
   * [[WordPress Popular Posts]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/WordPress-Popular-Posts/_edit)
   * [[Yet Another Related Posts Plugin]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/Yet-Another-Related-Posts-Plugin/_edit)
+  * [[Yoast WordPress SEO]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/Yoast-WordPress-SEO/_edit)
   * [[Snippy]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/snippy/_edit)
 * [[AnimateCC]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/animatecc/_edit)
 * [[Design Stock]] [:pencil:](https://github.com/yagisawatakuya/Wiki/wiki/design_stock/_edit)
